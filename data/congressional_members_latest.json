@@ -1,7 +1,15 @@
 {
-  "last_updated": "2026-11-29T14:56:50.042745",
+  "last_updated": "2026-11-30T18:10:58.366534",
   "total_members": 750,
   "members": [
+    {
+      "first_name": "Kevin",
+      "last_name": "Hern",
+      "state": "Oklahoma",
+      "district": "1",
+      "party": "Republican",
+      "chamber": "House"
+    },
     {
       "first_name": "Guy",
       "last_name": "Vander Jagt",
@@ -1312,14 +1320,6 @@
       "state": "New York",
       "district": "14",
       "party": "Democratic",
-      "chamber": "House"
-    },
-    {
-      "first_name": "Kevin",
-      "last_name": "Hern",
-      "state": "Oklahoma",
-      "district": "1",
-      "party": "Republican",
       "chamber": "House"
     },
     {

@@ -1,4 +1,5 @@
 first_name,last_name,state,district,party,chamber
+Kevin,Hern,Oklahoma,1,Republican,House
 Guy,Vander Jagt,Michigan,9,Republican,House
 James,Corman,California,21,Democratic,House
 "Beryl,",Anthony,Arkansas,4,Democratic,House
@@ -163,7 +164,6 @@ Daniel,Meuser,Pennsylvania,9,Republican,House
 Chrissy,Houlahan,Pennsylvania,6,Democratic,House
 Madeleine,Dean,Pennsylvania,4,Democratic,House
 Alexandria,Ocasio-Cortez,New York,14,Democratic,House
-Kevin,Hern,Oklahoma,1,Republican,House
 Joseph,Morelle,New York,25,Democratic,House
 Mary,Scanlon,Pennsylvania,5,Democratic,House
 Troy,Balderson,Ohio,12,Republican,House
