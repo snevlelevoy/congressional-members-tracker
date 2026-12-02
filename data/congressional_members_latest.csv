@@ -1,5 +1,9 @@
 first_name,last_name,state,district,party,chamber
-Kevin,Hern,Oklahoma,1,Republican,House
+Mark,Tedford,Oklahoma,1,Republican,House
+Edward,Kaufman,Delaware,At-Large,Democratic,Senate
+Alan,Armstrong,Oklahoma,At-Large,Republican,Senate
+Kevin,Hern,Oklahoma,At-Large,Republican,Senate
+Ashley,Moody,Florida,At-Large,Republican,Senate
 Guy,Vander Jagt,Michigan,9,Republican,House
 James,Corman,California,21,Democratic,House
 "Beryl,",Anthony,Arkansas,4,Democratic,House
@@ -11,7 +15,6 @@ Tim,Sheehy,Montana,At-Large,Republican,Senate
 Adam,Schiff,California,At-Large,Democratic,Senate
 James,Risch,Idaho,At-Large,Republican,Senate
 Bernie,Moreno,Ohio,At-Large,Republican,Senate
-Ashley,Moody,Florida,At-Large,Republican,Senate
 David,McCormick,Pennsylvania,At-Large,Republican,Senate
 Andy,Kim,New Jersey,At-Large,Democratic,Senate
 James,Justice,West Virginia,At-Large,Republican,Senate
@@ -20,7 +23,6 @@ Ruben,Gallego,Arizona,At-Large,Democratic,Senate
 John,Curtis,Utah,At-Large,Republican,Senate
 Lisa,Blunt Rochester,Delaware,At-Large,Democratic,Senate
 Jim,Banks,Indiana,At-Large,Republican,Senate
-Alan,Armstrong,Oklahoma,At-Large,Republican,Senate
 Angela,Alsobrooks,Maryland,At-Large,Democratic,Senate
 Richard,McCormick,Georgia,7,Republican,House
 Barry,Moore,Alabama,1,Republican,House
@@ -747,5 +749,3 @@ James,Scheuer,New York,8,Democratic,House
 Warren,Magnuson,Washington,At-Large,Democratic,Senate
 Allen,Ellender,Louisiana,At-Large,Democratic,Senate
 George,Holding,North Carolina,2,Republican,House
-James,Eastland,Mississippi,At-Large,Democratic,Senate
-Bill,Archer,Texas,7,Republican,House
