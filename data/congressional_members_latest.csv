@@ -1,8 +1,9 @@
 first_name,last_name,state,district,party,chamber
+Ray,LaHood,Illinois,18,Republican,House
 Mark,Tedford,Oklahoma,1,Republican,House
+Kevin,Hern,Oklahoma,At-Large,Republican,Senate
 Edward,Kaufman,Delaware,At-Large,Democratic,Senate
 Alan,Armstrong,Oklahoma,At-Large,Republican,Senate
-Kevin,Hern,Oklahoma,At-Large,Republican,Senate
 Ashley,Moody,Florida,At-Large,Republican,Senate
 Guy,Vander Jagt,Michigan,9,Republican,House
 James,Corman,California,21,Democratic,House
@@ -748,4 +749,3 @@ Milton,Young,North Dakota,At-Large,Republican,Senate
 James,Scheuer,New York,8,Democratic,House
 Warren,Magnuson,Washington,At-Large,Democratic,Senate
 Allen,Ellender,Louisiana,At-Large,Democratic,Senate
-George,Holding,North Carolina,2,Republican,House

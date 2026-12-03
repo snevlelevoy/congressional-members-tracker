@@ -1,7 +1,15 @@
 {
-  "last_updated": "2026-12-02T01:00:31.584491",
+  "last_updated": "2026-12-03T06:04:48.493026",
   "total_members": 750,
   "members": [
+    {
+      "first_name": "Ray",
+      "last_name": "LaHood",
+      "state": "Illinois",
+      "district": "18",
+      "party": "Republican",
+      "chamber": "House"
+    },
     {
       "first_name": "Mark",
       "last_name": "Tedford",
@@ -9,6 +17,14 @@
       "district": "1",
       "party": "Republican",
       "chamber": "House"
+    },
+    {
+      "first_name": "Kevin",
+      "last_name": "Hern",
+      "state": "Oklahoma",
+      "district": "At-Large",
+      "party": "Republican",
+      "chamber": "Senate"
     },
     {
       "first_name": "Edward",
@@ -21,14 +37,6 @@
     {
       "first_name": "Alan",
       "last_name": "Armstrong",
-      "state": "Oklahoma",
-      "district": "At-Large",
-      "party": "Republican",
-      "chamber": "Senate"
-    },
-    {
-      "first_name": "Kevin",
-      "last_name": "Hern",
       "state": "Oklahoma",
       "district": "At-Large",
       "party": "Republican",
@@ -5993,14 +6001,6 @@
       "district": "At-Large",
       "party": "Democratic",
       "chamber": "Senate"
-    },
-    {
-      "first_name": "George",
-      "last_name": "Holding",
-      "state": "North Carolina",
-      "district": "2",
-      "party": "Republican",
-      "chamber": "House"
     }
   ]
 }
