@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-04T14:13:58.272461",
+  "last_updated": "2026-12-05T15:06:25.337311",
   "total_members": 750,
   "members": [
     {
@@ -9,126 +9,6 @@
       "district": "At-Large",
       "party": "Republican",
       "chamber": "Senate"
-    },
-    {
-      "first_name": "Riley",
-      "last_name": "Moore",
-      "state": "West Virginia",
-      "district": "2",
-      "party": "Republican",
-      "chamber": "House"
-    },
-    {
-      "first_name": "Tony",
-      "last_name": "Wied",
-      "state": "Wisconsin",
-      "district": "8",
-      "party": "Republican",
-      "chamber": "House"
-    },
-    {
-      "first_name": "Derrick",
-      "last_name": "Van Orden",
-      "state": "Wisconsin",
-      "district": "3",
-      "party": "Republican",
-      "chamber": "House"
-    },
-    {
-      "first_name": "Harriet",
-      "last_name": "Hageman",
-      "state": "Wyoming",
-      "district": "",
-      "party": "Republican",
-      "chamber": "House"
-    },
-    {
-      "first_name": "Marilyn",
-      "last_name": "Strickland",
-      "state": "Washington",
-      "district": "10",
-      "party": "Democratic",
-      "chamber": "House"
-    },
-    {
-      "first_name": "Scott",
-      "last_name": "Fitzgerald",
-      "state": "Wisconsin",
-      "district": "5",
-      "party": "Republican",
-      "chamber": "House"
-    },
-    {
-      "first_name": "Thomas",
-      "last_name": "Tiffany",
-      "state": "Wisconsin",
-      "district": "7",
-      "party": "Republican",
-      "chamber": "House"
-    },
-    {
-      "first_name": "Carol",
-      "last_name": "Miller",
-      "state": "West Virginia",
-      "district": "1",
-      "party": "Republican",
-      "chamber": "House"
-    },
-    {
-      "first_name": "Bryan",
-      "last_name": "Steil",
-      "state": "Wisconsin",
-      "district": "1",
-      "party": "Republican",
-      "chamber": "House"
-    },
-    {
-      "first_name": "Glenn",
-      "last_name": "Grothman",
-      "state": "Wisconsin",
-      "district": "6",
-      "party": "Republican",
-      "chamber": "House"
-    },
-    {
-      "first_name": "Mark",
-      "last_name": "Pocan",
-      "state": "Wisconsin",
-      "district": "2",
-      "party": "Democratic",
-      "chamber": "House"
-    },
-    {
-      "first_name": "Adam",
-      "last_name": "Smith",
-      "state": "Washington",
-      "district": "9",
-      "party": "Democratic",
-      "chamber": "House"
-    },
-    {
-      "first_name": "Gwen",
-      "last_name": "Moore",
-      "state": "Wisconsin",
-      "district": "4",
-      "party": "Democratic",
-      "chamber": "House"
-    },
-    {
-      "first_name": "Christian",
-      "last_name": "Menefee",
-      "state": "Texas",
-      "district": "18",
-      "party": "Democratic",
-      "chamber": "House"
-    },
-    {
-      "first_name": "Matt",
-      "last_name": "Van Epps",
-      "state": "Tennessee",
-      "district": "7",
-      "party": "Republican",
-      "chamber": "House"
     },
     {
       "first_name": "James",
@@ -171,6 +51,14 @@
       "chamber": "House"
     },
     {
+      "first_name": "Riley",
+      "last_name": "Moore",
+      "state": "West Virginia",
+      "district": "2",
+      "party": "Republican",
+      "chamber": "House"
+    },
+    {
       "first_name": "Mike",
       "last_name": "Kennedy",
       "state": "Utah",
@@ -195,18 +83,18 @@
       "chamber": "House"
     },
     {
-      "first_name": "Craig",
-      "last_name": "Goldman",
-      "state": "Texas",
-      "district": "12",
-      "party": "Republican",
-      "chamber": "House"
-    },
-    {
       "first_name": "Michael",
       "last_name": "Baumgartner",
       "state": "Washington",
       "district": "5",
+      "party": "Republican",
+      "chamber": "House"
+    },
+    {
+      "first_name": "Tony",
+      "last_name": "Wied",
+      "state": "Wisconsin",
+      "district": "8",
       "party": "Republican",
       "chamber": "House"
     },
@@ -227,9 +115,9 @@
       "chamber": "House"
     },
     {
-      "first_name": "Keith",
-      "last_name": "Self",
-      "state": "Texas",
+      "first_name": "Derrick",
+      "last_name": "Van Orden",
+      "state": "Wisconsin",
       "district": "3",
       "party": "Republican",
       "chamber": "House"
@@ -240,30 +128,6 @@
       "state": "Washington",
       "district": "3",
       "party": "Democratic",
-      "chamber": "House"
-    },
-    {
-      "first_name": "Andrew",
-      "last_name": "Ogles",
-      "state": "Tennessee",
-      "district": "5",
-      "party": "Republican",
-      "chamber": "House"
-    },
-    {
-      "first_name": "Nathaniel",
-      "last_name": "Moran",
-      "state": "Texas",
-      "district": "1",
-      "party": "Republican",
-      "chamber": "House"
-    },
-    {
-      "first_name": "Morgan",
-      "last_name": "Luttrell",
-      "state": "Texas",
-      "district": "8",
-      "party": "Republican",
       "chamber": "House"
     },
     {
@@ -283,18 +147,10 @@
       "chamber": "House"
     },
     {
-      "first_name": "Russell",
-      "last_name": "Fry",
-      "state": "South Carolina",
-      "district": "7",
-      "party": "Republican",
-      "chamber": "House"
-    },
-    {
-      "first_name": "Monica",
-      "last_name": "De La Cruz",
-      "state": "Texas",
-      "district": "15",
+      "first_name": "Harriet",
+      "last_name": "Hageman",
+      "state": "Wyoming",
+      "district": "",
       "party": "Republican",
       "chamber": "House"
     },
@@ -323,14 +179,6 @@
       "chamber": "House"
     },
     {
-      "first_name": "Jake",
-      "last_name": "Ellzey",
-      "state": "Texas",
-      "district": "6",
-      "party": "Republican",
-      "chamber": "House"
-    },
-    {
       "first_name": "Beth",
       "last_name": "Van Duyne",
       "state": "Texas",
@@ -339,11 +187,11 @@
       "chamber": "House"
     },
     {
-      "first_name": "August",
-      "last_name": "Pfluger",
-      "state": "Texas",
-      "district": "11",
-      "party": "Republican",
+      "first_name": "Marilyn",
+      "last_name": "Strickland",
+      "state": "Washington",
+      "district": "10",
+      "party": "Democratic",
       "chamber": "House"
     },
     {
@@ -366,6 +214,574 @@
       "first_name": "Blake",
       "last_name": "Moore",
       "state": "Utah",
+      "district": "1",
+      "party": "Republican",
+      "chamber": "House"
+    },
+    {
+      "first_name": "Scott",
+      "last_name": "Fitzgerald",
+      "state": "Wisconsin",
+      "district": "5",
+      "party": "Republican",
+      "chamber": "House"
+    },
+    {
+      "first_name": "Thomas",
+      "last_name": "Tiffany",
+      "state": "Wisconsin",
+      "district": "7",
+      "party": "Republican",
+      "chamber": "House"
+    },
+    {
+      "first_name": "Carol",
+      "last_name": "Miller",
+      "state": "West Virginia",
+      "district": "1",
+      "party": "Republican",
+      "chamber": "House"
+    },
+    {
+      "first_name": "Bryan",
+      "last_name": "Steil",
+      "state": "Wisconsin",
+      "district": "1",
+      "party": "Republican",
+      "chamber": "House"
+    },
+    {
+      "first_name": "Kim",
+      "last_name": "Schrier",
+      "state": "Washington",
+      "district": "8",
+      "party": "Democratic",
+      "chamber": "House"
+    },
+    {
+      "first_name": "Ben",
+      "last_name": "Cline",
+      "state": "Virginia",
+      "district": "6",
+      "party": "Republican",
+      "chamber": "House"
+    },
+    {
+      "first_name": "Sylvia",
+      "last_name": "Garcia",
+      "state": "Texas",
+      "district": "29",
+      "party": "Democratic",
+      "chamber": "House"
+    },
+    {
+      "first_name": "Michael",
+      "last_name": "Cloud",
+      "state": "Texas",
+      "district": "27",
+      "party": "Republican",
+      "chamber": "House"
+    },
+    {
+      "first_name": "Pramila",
+      "last_name": "Jayapal",
+      "state": "Washington",
+      "district": "7",
+      "party": "Democratic",
+      "chamber": "House"
+    },
+    {
+      "first_name": "Vicente",
+      "last_name": "Gonzalez",
+      "state": "Texas",
+      "district": "34",
+      "party": "Democratic",
+      "chamber": "House"
+    },
+    {
+      "first_name": "Glenn",
+      "last_name": "Grothman",
+      "state": "Wisconsin",
+      "district": "6",
+      "party": "Republican",
+      "chamber": "House"
+    },
+    {
+      "first_name": "Dan",
+      "last_name": "Newhouse",
+      "state": "Washington",
+      "district": "4",
+      "party": "Republican",
+      "chamber": "House"
+    },
+    {
+      "first_name": "Stacey",
+      "last_name": "Plaskett",
+      "state": "Virgin Islands",
+      "district": "",
+      "party": "Democratic",
+      "chamber": "House"
+    },
+    {
+      "first_name": "Donald",
+      "last_name": "Beyer",
+      "state": "Virginia",
+      "district": "8",
+      "party": "Democratic",
+      "chamber": "House"
+    },
+    {
+      "first_name": "Brian",
+      "last_name": "Babin",
+      "state": "Texas",
+      "district": "36",
+      "party": "Republican",
+      "chamber": "House"
+    },
+    {
+      "first_name": "Mark",
+      "last_name": "Pocan",
+      "state": "Wisconsin",
+      "district": "2",
+      "party": "Democratic",
+      "chamber": "House"
+    },
+    {
+      "first_name": "Marc",
+      "last_name": "Veasey",
+      "state": "Texas",
+      "district": "33",
+      "party": "Democratic",
+      "chamber": "House"
+    },
+    {
+      "first_name": "Roger",
+      "last_name": "Williams",
+      "state": "Texas",
+      "district": "25",
+      "party": "Republican",
+      "chamber": "House"
+    },
+    {
+      "first_name": "Suzan",
+      "last_name": "DelBene",
+      "state": "Washington",
+      "district": "1",
+      "party": "Democratic",
+      "chamber": "House"
+    },
+    {
+      "first_name": "Robert",
+      "last_name": "Wittman",
+      "state": "Virginia",
+      "district": "1",
+      "party": "Republican",
+      "chamber": "House"
+    },
+    {
+      "first_name": "H.",
+      "last_name": "Griffith",
+      "state": "Virginia",
+      "district": "9",
+      "party": "Republican",
+      "chamber": "House"
+    },
+    {
+      "first_name": "Adam",
+      "last_name": "Smith",
+      "state": "Washington",
+      "district": "9",
+      "party": "Democratic",
+      "chamber": "House"
+    },
+    {
+      "first_name": "Robert",
+      "last_name": "Scott",
+      "state": "Virginia",
+      "district": "3",
+      "party": "Democratic",
+      "chamber": "House"
+    },
+    {
+      "first_name": "Gwen",
+      "last_name": "Moore",
+      "state": "Wisconsin",
+      "district": "4",
+      "party": "Democratic",
+      "chamber": "House"
+    },
+    {
+      "first_name": "Henry",
+      "last_name": "Cuellar",
+      "state": "Texas",
+      "district": "28",
+      "party": "Democratic",
+      "chamber": "House"
+    },
+    {
+      "first_name": "John",
+      "last_name": "Carter",
+      "state": "Texas",
+      "district": "31",
+      "party": "Republican",
+      "chamber": "House"
+    },
+    {
+      "first_name": "Rick",
+      "last_name": "Larsen",
+      "state": "Washington",
+      "district": "2",
+      "party": "Democratic",
+      "chamber": "House"
+    },
+    {
+      "first_name": "Lloyd",
+      "last_name": "Doggett",
+      "state": "Texas",
+      "district": "37",
+      "party": "Democratic",
+      "chamber": "House"
+    },
+    {
+      "first_name": "Mark",
+      "last_name": "Tedford",
+      "state": "Oklahoma",
+      "district": "1",
+      "party": "Republican",
+      "chamber": "House"
+    },
+    {
+      "first_name": "Christian",
+      "last_name": "Menefee",
+      "state": "Texas",
+      "district": "18",
+      "party": "Democratic",
+      "chamber": "House"
+    },
+    {
+      "first_name": "Matt",
+      "last_name": "Van Epps",
+      "state": "Tennessee",
+      "district": "7",
+      "party": "Republican",
+      "chamber": "House"
+    },
+    {
+      "first_name": "David",
+      "last_name": "Taylor",
+      "state": "Ohio",
+      "district": "2",
+      "party": "Republican",
+      "chamber": "House"
+    },
+    {
+      "first_name": "Josh",
+      "last_name": "Riley",
+      "state": "New York",
+      "district": "19",
+      "party": "Democratic",
+      "chamber": "House"
+    },
+    {
+      "first_name": "John",
+      "last_name": "Mannion",
+      "state": "New York",
+      "district": "22",
+      "party": "Democratic",
+      "chamber": "House"
+    },
+    {
+      "first_name": "Ryan",
+      "last_name": "Mackenzie",
+      "state": "Pennsylvania",
+      "district": "7",
+      "party": "Republican",
+      "chamber": "House"
+    },
+    {
+      "first_name": "George",
+      "last_name": "Latimer",
+      "state": "New York",
+      "district": "16",
+      "party": "Democratic",
+      "chamber": "House"
+    },
+    {
+      "first_name": "Pablo",
+      "last_name": "Hernández",
+      "state": "Puerto Rico",
+      "district": "",
+      "party": "Democratic",
+      "chamber": "House"
+    },
+    {
+      "first_name": "Craig",
+      "last_name": "Goldman",
+      "state": "Texas",
+      "district": "12",
+      "party": "Republican",
+      "chamber": "House"
+    },
+    {
+      "first_name": "Maxine",
+      "last_name": "Dexter",
+      "state": "Oregon",
+      "district": "3",
+      "party": "Democratic",
+      "chamber": "House"
+    },
+    {
+      "first_name": "Robert",
+      "last_name": "Bresnahan",
+      "state": "Pennsylvania",
+      "district": "8",
+      "party": "Republican",
+      "chamber": "House"
+    },
+    {
+      "first_name": "Janelle",
+      "last_name": "Bynum",
+      "state": "Oregon",
+      "district": "5",
+      "party": "Democratic",
+      "chamber": "House"
+    },
+    {
+      "first_name": "Sheri",
+      "last_name": "Biggs",
+      "state": "South Carolina",
+      "district": "3",
+      "party": "Republican",
+      "chamber": "House"
+    },
+    {
+      "first_name": "Michael",
+      "last_name": "Rulli",
+      "state": "Ohio",
+      "district": "6",
+      "party": "Republican",
+      "chamber": "House"
+    },
+    {
+      "first_name": "Timothy",
+      "last_name": "Kennedy",
+      "state": "New York",
+      "district": "26",
+      "party": "Democratic",
+      "chamber": "House"
+    },
+    {
+      "first_name": "Gabe",
+      "last_name": "Amo",
+      "state": "Rhode Island",
+      "district": "1",
+      "party": "Democratic",
+      "chamber": "House"
+    },
+    {
+      "first_name": "Emilia",
+      "last_name": "Sykes",
+      "state": "Ohio",
+      "district": "13",
+      "party": "Democratic",
+      "chamber": "House"
+    },
+    {
+      "first_name": "Keith",
+      "last_name": "Self",
+      "state": "Texas",
+      "district": "3",
+      "party": "Republican",
+      "chamber": "House"
+    },
+    {
+      "first_name": "Andrea",
+      "last_name": "Salinas",
+      "state": "Oregon",
+      "district": "6",
+      "party": "Democratic",
+      "chamber": "House"
+    },
+    {
+      "first_name": "Andrew",
+      "last_name": "Ogles",
+      "state": "Tennessee",
+      "district": "5",
+      "party": "Republican",
+      "chamber": "House"
+    },
+    {
+      "first_name": "Nathaniel",
+      "last_name": "Moran",
+      "state": "Texas",
+      "district": "1",
+      "party": "Republican",
+      "chamber": "House"
+    },
+    {
+      "first_name": "Max",
+      "last_name": "Miller",
+      "state": "Ohio",
+      "district": "7",
+      "party": "Republican",
+      "chamber": "House"
+    },
+    {
+      "first_name": "Seth",
+      "last_name": "Magaziner",
+      "state": "Rhode Island",
+      "district": "2",
+      "party": "Democratic",
+      "chamber": "House"
+    },
+    {
+      "first_name": "Morgan",
+      "last_name": "Luttrell",
+      "state": "Texas",
+      "district": "8",
+      "party": "Republican",
+      "chamber": "House"
+    },
+    {
+      "first_name": "Summer",
+      "last_name": "Lee",
+      "state": "Pennsylvania",
+      "district": "12",
+      "party": "Democratic",
+      "chamber": "House"
+    },
+    {
+      "first_name": "Michael",
+      "last_name": "Lawler",
+      "state": "New York",
+      "district": "17",
+      "party": "Republican",
+      "chamber": "House"
+    },
+    {
+      "first_name": "Nicholas",
+      "last_name": "Langworthy",
+      "state": "New York",
+      "district": "23",
+      "party": "Republican",
+      "chamber": "House"
+    },
+    {
+      "first_name": "Greg",
+      "last_name": "Landsman",
+      "state": "Ohio",
+      "district": "1",
+      "party": "Democratic",
+      "chamber": "House"
+    },
+    {
+      "first_name": "Val",
+      "last_name": "Hoyle",
+      "state": "Oregon",
+      "district": "4",
+      "party": "Democratic",
+      "chamber": "House"
+    },
+    {
+      "first_name": "Daniel",
+      "last_name": "Goldman",
+      "state": "New York",
+      "district": "10",
+      "party": "Democratic",
+      "chamber": "House"
+    },
+    {
+      "first_name": "Russell",
+      "last_name": "Fry",
+      "state": "South Carolina",
+      "district": "7",
+      "party": "Republican",
+      "chamber": "House"
+    },
+    {
+      "first_name": "Christopher",
+      "last_name": "Deluzio",
+      "state": "Pennsylvania",
+      "district": "17",
+      "party": "Democratic",
+      "chamber": "House"
+    },
+    {
+      "first_name": "Monica",
+      "last_name": "De La Cruz",
+      "state": "Texas",
+      "district": "15",
+      "party": "Republican",
+      "chamber": "House"
+    },
+    {
+      "first_name": "Josh",
+      "last_name": "Brecheen",
+      "state": "Oklahoma",
+      "district": "2",
+      "party": "Republican",
+      "chamber": "House"
+    },
+    {
+      "first_name": "Patrick",
+      "last_name": "Ryan",
+      "state": "New York",
+      "district": "18",
+      "party": "Democratic",
+      "chamber": "House"
+    },
+    {
+      "first_name": "Mike",
+      "last_name": "Carey",
+      "state": "Ohio",
+      "district": "15",
+      "party": "Republican",
+      "chamber": "House"
+    },
+    {
+      "first_name": "Shontel",
+      "last_name": "Brown",
+      "state": "Ohio",
+      "district": "11",
+      "party": "Democratic",
+      "chamber": "House"
+    },
+    {
+      "first_name": "Jake",
+      "last_name": "Ellzey",
+      "state": "Texas",
+      "district": "6",
+      "party": "Republican",
+      "chamber": "House"
+    },
+    {
+      "first_name": "Ritchie",
+      "last_name": "Torres",
+      "state": "New York",
+      "district": "15",
+      "party": "Democratic",
+      "chamber": "House"
+    },
+    {
+      "first_name": "August",
+      "last_name": "Pfluger",
+      "state": "Texas",
+      "district": "11",
+      "party": "Republican",
+      "chamber": "House"
+    },
+    {
+      "first_name": "Nicole",
+      "last_name": "Malliotakis",
+      "state": "New York",
+      "district": "11",
+      "party": "Republican",
+      "chamber": "House"
+    },
+    {
+      "first_name": "Nancy",
+      "last_name": "Mace",
+      "state": "South Carolina",
       "district": "1",
       "party": "Republican",
       "chamber": "House"
@@ -395,27 +811,19 @@
       "chamber": "House"
     },
     {
-      "first_name": "Kim",
-      "last_name": "Schrier",
-      "state": "Washington",
-      "district": "8",
-      "party": "Democratic",
-      "chamber": "House"
-    },
-    {
-      "first_name": "Ben",
-      "last_name": "Cline",
-      "state": "Virginia",
-      "district": "6",
+      "first_name": "Stephanie",
+      "last_name": "Bice",
+      "state": "Oklahoma",
+      "district": "5",
       "party": "Republican",
       "chamber": "House"
     },
     {
-      "first_name": "Sylvia",
-      "last_name": "Garcia",
-      "state": "Texas",
-      "district": "29",
-      "party": "Democratic",
+      "first_name": "Cliff",
+      "last_name": "Bentz",
+      "state": "Oregon",
+      "district": "2",
+      "party": "Republican",
       "chamber": "House"
     },
     {
@@ -487,510 +895,6 @@
       "last_name": "Timmons",
       "state": "South Carolina",
       "district": "4",
-      "party": "Republican",
-      "chamber": "House"
-    },
-    {
-      "first_name": "Michael",
-      "last_name": "Cloud",
-      "state": "Texas",
-      "district": "27",
-      "party": "Republican",
-      "chamber": "House"
-    },
-    {
-      "first_name": "Ralph",
-      "last_name": "Norman",
-      "state": "South Carolina",
-      "district": "5",
-      "party": "Republican",
-      "chamber": "House"
-    },
-    {
-      "first_name": "Pramila",
-      "last_name": "Jayapal",
-      "state": "Washington",
-      "district": "7",
-      "party": "Democratic",
-      "chamber": "House"
-    },
-    {
-      "first_name": "Jodey",
-      "last_name": "Arrington",
-      "state": "Texas",
-      "district": "19",
-      "party": "Republican",
-      "chamber": "House"
-    },
-    {
-      "first_name": "Vicente",
-      "last_name": "Gonzalez",
-      "state": "Texas",
-      "district": "34",
-      "party": "Democratic",
-      "chamber": "House"
-    },
-    {
-      "first_name": "David",
-      "last_name": "Kustoff",
-      "state": "Tennessee",
-      "district": "8",
-      "party": "Republican",
-      "chamber": "House"
-    },
-    {
-      "first_name": "Dan",
-      "last_name": "Newhouse",
-      "state": "Washington",
-      "district": "4",
-      "party": "Republican",
-      "chamber": "House"
-    },
-    {
-      "first_name": "Stacey",
-      "last_name": "Plaskett",
-      "state": "Virgin Islands",
-      "district": "",
-      "party": "Democratic",
-      "chamber": "House"
-    },
-    {
-      "first_name": "Donald",
-      "last_name": "Beyer",
-      "state": "Virginia",
-      "district": "8",
-      "party": "Democratic",
-      "chamber": "House"
-    },
-    {
-      "first_name": "Brian",
-      "last_name": "Babin",
-      "state": "Texas",
-      "district": "36",
-      "party": "Republican",
-      "chamber": "House"
-    },
-    {
-      "first_name": "Marc",
-      "last_name": "Veasey",
-      "state": "Texas",
-      "district": "33",
-      "party": "Democratic",
-      "chamber": "House"
-    },
-    {
-      "first_name": "Roger",
-      "last_name": "Williams",
-      "state": "Texas",
-      "district": "25",
-      "party": "Republican",
-      "chamber": "House"
-    },
-    {
-      "first_name": "Joaquin",
-      "last_name": "Castro",
-      "state": "Texas",
-      "district": "20",
-      "party": "Democratic",
-      "chamber": "House"
-    },
-    {
-      "first_name": "Randy",
-      "last_name": "Weber",
-      "state": "Texas",
-      "district": "14",
-      "party": "Republican",
-      "chamber": "House"
-    },
-    {
-      "first_name": "Suzan",
-      "last_name": "DelBene",
-      "state": "Washington",
-      "district": "1",
-      "party": "Democratic",
-      "chamber": "House"
-    },
-    {
-      "first_name": "Robert",
-      "last_name": "Wittman",
-      "state": "Virginia",
-      "district": "1",
-      "party": "Republican",
-      "chamber": "House"
-    },
-    {
-      "first_name": "H.",
-      "last_name": "Griffith",
-      "state": "Virginia",
-      "district": "9",
-      "party": "Republican",
-      "chamber": "House"
-    },
-    {
-      "first_name": "Scott",
-      "last_name": "DesJarlais",
-      "state": "Tennessee",
-      "district": "4",
-      "party": "Republican",
-      "chamber": "House"
-    },
-    {
-      "first_name": "Charles",
-      "last_name": "Fleischmann",
-      "state": "Tennessee",
-      "district": "3",
-      "party": "Republican",
-      "chamber": "House"
-    },
-    {
-      "first_name": "Steve",
-      "last_name": "Cohen",
-      "state": "Tennessee",
-      "district": "9",
-      "party": "Democratic",
-      "chamber": "House"
-    },
-    {
-      "first_name": "Pete",
-      "last_name": "Sessions",
-      "state": "Texas",
-      "district": "17",
-      "party": "Republican",
-      "chamber": "House"
-    },
-    {
-      "first_name": "Robert",
-      "last_name": "Scott",
-      "state": "Virginia",
-      "district": "3",
-      "party": "Democratic",
-      "chamber": "House"
-    },
-    {
-      "first_name": "Henry",
-      "last_name": "Cuellar",
-      "state": "Texas",
-      "district": "28",
-      "party": "Democratic",
-      "chamber": "House"
-    },
-    {
-      "first_name": "Michael",
-      "last_name": "McCaul",
-      "state": "Texas",
-      "district": "10",
-      "party": "Republican",
-      "chamber": "House"
-    },
-    {
-      "first_name": "Al",
-      "last_name": "Green",
-      "state": "Texas",
-      "district": "9",
-      "party": "Democratic",
-      "chamber": "House"
-    },
-    {
-      "first_name": "John",
-      "last_name": "Carter",
-      "state": "Texas",
-      "district": "31",
-      "party": "Republican",
-      "chamber": "House"
-    },
-    {
-      "first_name": "Rick",
-      "last_name": "Larsen",
-      "state": "Washington",
-      "district": "2",
-      "party": "Democratic",
-      "chamber": "House"
-    },
-    {
-      "first_name": "James",
-      "last_name": "Clyburn",
-      "state": "South Carolina",
-      "district": "6",
-      "party": "Democratic",
-      "chamber": "House"
-    },
-    {
-      "first_name": "Lloyd",
-      "last_name": "Doggett",
-      "state": "Texas",
-      "district": "37",
-      "party": "Democratic",
-      "chamber": "House"
-    },
-    {
-      "first_name": "Mark",
-      "last_name": "Tedford",
-      "state": "Oklahoma",
-      "district": "1",
-      "party": "Republican",
-      "chamber": "House"
-    },
-    {
-      "first_name": "David",
-      "last_name": "Taylor",
-      "state": "Ohio",
-      "district": "2",
-      "party": "Republican",
-      "chamber": "House"
-    },
-    {
-      "first_name": "Josh",
-      "last_name": "Riley",
-      "state": "New York",
-      "district": "19",
-      "party": "Democratic",
-      "chamber": "House"
-    },
-    {
-      "first_name": "John",
-      "last_name": "Mannion",
-      "state": "New York",
-      "district": "22",
-      "party": "Democratic",
-      "chamber": "House"
-    },
-    {
-      "first_name": "Ryan",
-      "last_name": "Mackenzie",
-      "state": "Pennsylvania",
-      "district": "7",
-      "party": "Republican",
-      "chamber": "House"
-    },
-    {
-      "first_name": "George",
-      "last_name": "Latimer",
-      "state": "New York",
-      "district": "16",
-      "party": "Democratic",
-      "chamber": "House"
-    },
-    {
-      "first_name": "Pablo",
-      "last_name": "Hernández",
-      "state": "Puerto Rico",
-      "district": "",
-      "party": "Democratic",
-      "chamber": "House"
-    },
-    {
-      "first_name": "Maxine",
-      "last_name": "Dexter",
-      "state": "Oregon",
-      "district": "3",
-      "party": "Democratic",
-      "chamber": "House"
-    },
-    {
-      "first_name": "Robert",
-      "last_name": "Bresnahan",
-      "state": "Pennsylvania",
-      "district": "8",
-      "party": "Republican",
-      "chamber": "House"
-    },
-    {
-      "first_name": "Janelle",
-      "last_name": "Bynum",
-      "state": "Oregon",
-      "district": "5",
-      "party": "Democratic",
-      "chamber": "House"
-    },
-    {
-      "first_name": "Sheri",
-      "last_name": "Biggs",
-      "state": "South Carolina",
-      "district": "3",
-      "party": "Republican",
-      "chamber": "House"
-    },
-    {
-      "first_name": "Michael",
-      "last_name": "Rulli",
-      "state": "Ohio",
-      "district": "6",
-      "party": "Republican",
-      "chamber": "House"
-    },
-    {
-      "first_name": "Timothy",
-      "last_name": "Kennedy",
-      "state": "New York",
-      "district": "26",
-      "party": "Democratic",
-      "chamber": "House"
-    },
-    {
-      "first_name": "Gabe",
-      "last_name": "Amo",
-      "state": "Rhode Island",
-      "district": "1",
-      "party": "Democratic",
-      "chamber": "House"
-    },
-    {
-      "first_name": "Emilia",
-      "last_name": "Sykes",
-      "state": "Ohio",
-      "district": "13",
-      "party": "Democratic",
-      "chamber": "House"
-    },
-    {
-      "first_name": "Andrea",
-      "last_name": "Salinas",
-      "state": "Oregon",
-      "district": "6",
-      "party": "Democratic",
-      "chamber": "House"
-    },
-    {
-      "first_name": "Max",
-      "last_name": "Miller",
-      "state": "Ohio",
-      "district": "7",
-      "party": "Republican",
-      "chamber": "House"
-    },
-    {
-      "first_name": "Seth",
-      "last_name": "Magaziner",
-      "state": "Rhode Island",
-      "district": "2",
-      "party": "Democratic",
-      "chamber": "House"
-    },
-    {
-      "first_name": "Summer",
-      "last_name": "Lee",
-      "state": "Pennsylvania",
-      "district": "12",
-      "party": "Democratic",
-      "chamber": "House"
-    },
-    {
-      "first_name": "Michael",
-      "last_name": "Lawler",
-      "state": "New York",
-      "district": "17",
-      "party": "Republican",
-      "chamber": "House"
-    },
-    {
-      "first_name": "Nicholas",
-      "last_name": "Langworthy",
-      "state": "New York",
-      "district": "23",
-      "party": "Republican",
-      "chamber": "House"
-    },
-    {
-      "first_name": "Greg",
-      "last_name": "Landsman",
-      "state": "Ohio",
-      "district": "1",
-      "party": "Democratic",
-      "chamber": "House"
-    },
-    {
-      "first_name": "Val",
-      "last_name": "Hoyle",
-      "state": "Oregon",
-      "district": "4",
-      "party": "Democratic",
-      "chamber": "House"
-    },
-    {
-      "first_name": "Daniel",
-      "last_name": "Goldman",
-      "state": "New York",
-      "district": "10",
-      "party": "Democratic",
-      "chamber": "House"
-    },
-    {
-      "first_name": "Christopher",
-      "last_name": "Deluzio",
-      "state": "Pennsylvania",
-      "district": "17",
-      "party": "Democratic",
-      "chamber": "House"
-    },
-    {
-      "first_name": "Josh",
-      "last_name": "Brecheen",
-      "state": "Oklahoma",
-      "district": "2",
-      "party": "Republican",
-      "chamber": "House"
-    },
-    {
-      "first_name": "Patrick",
-      "last_name": "Ryan",
-      "state": "New York",
-      "district": "18",
-      "party": "Democratic",
-      "chamber": "House"
-    },
-    {
-      "first_name": "Mike",
-      "last_name": "Carey",
-      "state": "Ohio",
-      "district": "15",
-      "party": "Republican",
-      "chamber": "House"
-    },
-    {
-      "first_name": "Shontel",
-      "last_name": "Brown",
-      "state": "Ohio",
-      "district": "11",
-      "party": "Democratic",
-      "chamber": "House"
-    },
-    {
-      "first_name": "Ritchie",
-      "last_name": "Torres",
-      "state": "New York",
-      "district": "15",
-      "party": "Democratic",
-      "chamber": "House"
-    },
-    {
-      "first_name": "Nicole",
-      "last_name": "Malliotakis",
-      "state": "New York",
-      "district": "11",
-      "party": "Republican",
-      "chamber": "House"
-    },
-    {
-      "first_name": "Nancy",
-      "last_name": "Mace",
-      "state": "South Carolina",
-      "district": "1",
-      "party": "Republican",
-      "chamber": "House"
-    },
-    {
-      "first_name": "Stephanie",
-      "last_name": "Bice",
-      "state": "Oklahoma",
-      "district": "5",
-      "party": "Republican",
-      "chamber": "House"
-    },
-    {
-      "first_name": "Cliff",
-      "last_name": "Bentz",
-      "state": "Oregon",
-      "district": "2",
       "party": "Republican",
       "chamber": "House"
     },
@@ -1067,6 +971,30 @@
       "chamber": "House"
     },
     {
+      "first_name": "Ralph",
+      "last_name": "Norman",
+      "state": "South Carolina",
+      "district": "5",
+      "party": "Republican",
+      "chamber": "House"
+    },
+    {
+      "first_name": "Jodey",
+      "last_name": "Arrington",
+      "state": "Texas",
+      "district": "19",
+      "party": "Republican",
+      "chamber": "House"
+    },
+    {
+      "first_name": "David",
+      "last_name": "Kustoff",
+      "state": "Tennessee",
+      "district": "8",
+      "party": "Republican",
+      "chamber": "House"
+    },
+    {
       "first_name": "Lloyd",
       "last_name": "Smucker",
       "state": "Pennsylvania",
@@ -1131,6 +1059,22 @@
       "chamber": "House"
     },
     {
+      "first_name": "Joaquin",
+      "last_name": "Castro",
+      "state": "Texas",
+      "district": "20",
+      "party": "Democratic",
+      "chamber": "House"
+    },
+    {
+      "first_name": "Randy",
+      "last_name": "Weber",
+      "state": "Texas",
+      "district": "14",
+      "party": "Republican",
+      "chamber": "House"
+    },
+    {
       "first_name": "Scott",
       "last_name": "Perry",
       "state": "Pennsylvania",
@@ -1163,6 +1107,14 @@
       "chamber": "House"
     },
     {
+      "first_name": "Grace",
+      "last_name": "Meng",
+      "state": "New York",
+      "district": "6",
+      "party": "Democratic",
+      "chamber": "House"
+    },
+    {
       "first_name": "Suzanne",
       "last_name": "Bonamici",
       "state": "Oregon",
@@ -1179,11 +1131,35 @@
       "chamber": "House"
     },
     {
+      "first_name": "Scott",
+      "last_name": "DesJarlais",
+      "state": "Tennessee",
+      "district": "4",
+      "party": "Republican",
+      "chamber": "House"
+    },
+    {
+      "first_name": "Charles",
+      "last_name": "Fleischmann",
+      "state": "Tennessee",
+      "district": "3",
+      "party": "Republican",
+      "chamber": "House"
+    },
+    {
       "first_name": "Mike",
       "last_name": "Kelly",
       "state": "Pennsylvania",
       "district": "16",
       "party": "Republican",
+      "chamber": "House"
+    },
+    {
+      "first_name": "Steve",
+      "last_name": "Cohen",
+      "state": "Tennessee",
+      "district": "9",
+      "party": "Democratic",
       "chamber": "House"
     },
     {
@@ -1219,6 +1195,14 @@
       "chamber": "House"
     },
     {
+      "first_name": "Pete",
+      "last_name": "Sessions",
+      "state": "Texas",
+      "district": "17",
+      "party": "Republican",
+      "chamber": "House"
+    },
+    {
       "first_name": "Nydia",
       "last_name": "Velázquez",
       "state": "New York",
@@ -1243,6 +1227,22 @@
       "chamber": "House"
     },
     {
+      "first_name": "Michael",
+      "last_name": "McCaul",
+      "state": "Texas",
+      "district": "10",
+      "party": "Republican",
+      "chamber": "House"
+    },
+    {
+      "first_name": "Al",
+      "last_name": "Green",
+      "state": "Texas",
+      "district": "9",
+      "party": "Democratic",
+      "chamber": "House"
+    },
+    {
       "first_name": "Tom",
       "last_name": "Cole",
       "state": "Oklahoma",
@@ -1264,6 +1264,14 @@
       "state": "South Carolina",
       "district": "2",
       "party": "Republican",
+      "chamber": "House"
+    },
+    {
+      "first_name": "James",
+      "last_name": "Clyburn",
+      "state": "South Carolina",
+      "district": "6",
+      "party": "Democratic",
       "chamber": "House"
     },
     {
@@ -1299,11 +1307,27 @@
       "chamber": "House"
     },
     {
+      "first_name": "Johnny",
+      "last_name": "Olszewski",
+      "state": "Maryland",
+      "district": "2",
+      "party": "Democratic",
+      "chamber": "House"
+    },
+    {
       "first_name": "Addison",
       "last_name": "McDowell",
       "state": "North Carolina",
       "district": "6",
       "party": "Republican",
+      "chamber": "House"
+    },
+    {
+      "first_name": "Kristen",
+      "last_name": "McDonald Rivet",
+      "state": "Michigan",
+      "district": "8",
+      "party": "Democratic",
       "chamber": "House"
     },
     {
@@ -1319,6 +1343,14 @@
       "last_name": "Morrison",
       "state": "Minnesota",
       "district": "3",
+      "party": "Democratic",
+      "chamber": "House"
+    },
+    {
+      "first_name": "April",
+      "last_name": "McClain Delaney",
+      "state": "Maryland",
+      "district": "6",
       "party": "Democratic",
       "chamber": "House"
     },
@@ -1379,6 +1411,14 @@
       "chamber": "House"
     },
     {
+      "first_name": "Sarah",
+      "last_name": "Elfreth",
+      "state": "Maryland",
+      "district": "3",
+      "party": "Democratic",
+      "chamber": "House"
+    },
+    {
       "first_name": "Troy",
       "last_name": "Downing",
       "state": "Montana",
@@ -1403,6 +1443,14 @@
       "chamber": "House"
     },
     {
+      "first_name": "Tom",
+      "last_name": "Barrett",
+      "state": "Michigan",
+      "district": "7",
+      "party": "Republican",
+      "chamber": "House"
+    },
+    {
       "first_name": "LaMonica",
       "last_name": "McIver",
       "state": "New Jersey",
@@ -1423,6 +1471,14 @@
       "last_name": "Thanedar",
       "state": "Michigan",
       "district": "13",
+      "party": "Democratic",
+      "chamber": "House"
+    },
+    {
+      "first_name": "Hillary",
+      "last_name": "Scholten",
+      "state": "Michigan",
+      "district": "3",
       "party": "Democratic",
       "chamber": "House"
     },
@@ -1456,6 +1512,14 @@
       "state": "Michigan",
       "district": "10",
       "party": "Republican",
+      "chamber": "House"
+    },
+    {
+      "first_name": "Glenn",
+      "last_name": "Ivey",
+      "state": "Maryland",
+      "district": "4",
+      "party": "Democratic",
       "chamber": "House"
     },
     {
@@ -1539,6 +1603,14 @@
       "chamber": "House"
     },
     {
+      "first_name": "Lisa",
+      "last_name": "McClain",
+      "state": "Michigan",
+      "district": "9",
+      "party": "Republican",
+      "chamber": "House"
+    },
+    {
       "first_name": "Teresa",
       "last_name": "Leger Fernandez",
       "state": "New Mexico",
@@ -1563,11 +1635,27 @@
       "chamber": "House"
     },
     {
+      "first_name": "Jake",
+      "last_name": "Auchincloss",
+      "state": "Massachusetts",
+      "district": "4",
+      "party": "Democratic",
+      "chamber": "House"
+    },
+    {
       "first_name": "Gregory",
       "last_name": "Murphy",
       "state": "North Carolina",
       "district": "3",
       "party": "Republican",
+      "chamber": "House"
+    },
+    {
+      "first_name": "Jared",
+      "last_name": "Golden",
+      "state": "Maine",
+      "district": "2",
+      "party": "Democratic",
       "chamber": "House"
     },
     {
@@ -1643,6 +1731,22 @@
       "chamber": "House"
     },
     {
+      "first_name": "Ayanna",
+      "last_name": "Pressley",
+      "state": "Massachusetts",
+      "district": "7",
+      "party": "Democratic",
+      "chamber": "House"
+    },
+    {
+      "first_name": "Lori",
+      "last_name": "Trahan",
+      "state": "Massachusetts",
+      "district": "3",
+      "party": "Democratic",
+      "chamber": "House"
+    },
+    {
       "first_name": "Thomas",
       "last_name": "Suozzi",
       "state": "New York",
@@ -1664,6 +1768,22 @@
       "state": "Nebraska",
       "district": "2",
       "party": "Republican",
+      "chamber": "House"
+    },
+    {
+      "first_name": "Jack",
+      "last_name": "Bergman",
+      "state": "Michigan",
+      "district": "1",
+      "party": "Republican",
+      "chamber": "House"
+    },
+    {
+      "first_name": "Jamie",
+      "last_name": "Raskin",
+      "state": "Maryland",
+      "district": "8",
+      "party": "Democratic",
       "chamber": "House"
     },
     {
@@ -1707,6 +1827,30 @@
       "chamber": "House"
     },
     {
+      "first_name": "Debbie",
+      "last_name": "Dingell",
+      "state": "Michigan",
+      "district": "6",
+      "party": "Democratic",
+      "chamber": "House"
+    },
+    {
+      "first_name": "John",
+      "last_name": "Moolenaar",
+      "state": "Michigan",
+      "district": "2",
+      "party": "Republican",
+      "chamber": "House"
+    },
+    {
+      "first_name": "Seth",
+      "last_name": "Moulton",
+      "state": "Massachusetts",
+      "district": "6",
+      "party": "Democratic",
+      "chamber": "House"
+    },
+    {
       "first_name": "Donald",
       "last_name": "Norcross",
       "state": "New Jersey",
@@ -1723,10 +1867,10 @@
       "chamber": "House"
     },
     {
-      "first_name": "Grace",
-      "last_name": "Meng",
-      "state": "New York",
-      "district": "6",
+      "first_name": "Katherine",
+      "last_name": "Clark",
+      "state": "Massachusetts",
+      "district": "5",
       "party": "Democratic",
       "chamber": "House"
     },
@@ -1771,6 +1915,30 @@
       "chamber": "House"
     },
     {
+      "first_name": "Bill",
+      "last_name": "Huizenga",
+      "state": "Michigan",
+      "district": "4",
+      "party": "Republican",
+      "chamber": "House"
+    },
+    {
+      "first_name": "Andy",
+      "last_name": "Harris",
+      "state": "Maryland",
+      "district": "1",
+      "party": "Republican",
+      "chamber": "House"
+    },
+    {
+      "first_name": "William",
+      "last_name": "Keating",
+      "state": "Massachusetts",
+      "district": "9",
+      "party": "Democratic",
+      "chamber": "House"
+    },
+    {
       "first_name": "Adrian",
       "last_name": "Smith",
       "state": "Nebraska",
@@ -1779,9 +1947,25 @@
       "chamber": "House"
     },
     {
+      "first_name": "Tim",
+      "last_name": "Walberg",
+      "state": "Michigan",
+      "district": "5",
+      "party": "Republican",
+      "chamber": "House"
+    },
+    {
       "first_name": "Dina",
       "last_name": "Titus",
       "state": "Nevada",
+      "district": "1",
+      "party": "Democratic",
+      "chamber": "House"
+    },
+    {
+      "first_name": "Chellie",
+      "last_name": "Pingree",
+      "state": "Maine",
       "district": "1",
       "party": "Democratic",
       "chamber": "House"
@@ -1803,6 +1987,14 @@
       "chamber": "House"
     },
     {
+      "first_name": "James",
+      "last_name": "McGovern",
+      "state": "Massachusetts",
+      "district": "2",
+      "party": "Democratic",
+      "chamber": "House"
+    },
+    {
       "first_name": "Bennie",
       "last_name": "Thompson",
       "state": "Mississippi",
@@ -1819,6 +2011,22 @@
       "chamber": "House"
     },
     {
+      "first_name": "Richard",
+      "last_name": "Neal",
+      "state": "Massachusetts",
+      "district": "1",
+      "party": "Democratic",
+      "chamber": "House"
+    },
+    {
+      "first_name": "Kweisi",
+      "last_name": "Mfume",
+      "state": "Maryland",
+      "district": "7",
+      "party": "Democratic",
+      "chamber": "House"
+    },
+    {
       "first_name": "Virginia",
       "last_name": "Foxx",
       "state": "North Carolina",
@@ -1831,6 +2039,14 @@
       "last_name": "Cleaver",
       "state": "Missouri",
       "district": "5",
+      "party": "Democratic",
+      "chamber": "House"
+    },
+    {
+      "first_name": "Stephen",
+      "last_name": "Lynch",
+      "state": "Massachusetts",
+      "district": "8",
       "party": "Democratic",
       "chamber": "House"
     },
@@ -1851,6 +2067,14 @@
       "chamber": "House"
     },
     {
+      "first_name": "Steny",
+      "last_name": "Hoyer",
+      "state": "Maryland",
+      "district": "5",
+      "party": "Democratic",
+      "chamber": "House"
+    },
+    {
       "first_name": "Everton",
       "last_name": "Blair",
       "state": "Georgia",
@@ -1863,6 +2087,22 @@
       "last_name": "Fuller",
       "state": "Georgia",
       "district": "14",
+      "party": "Republican",
+      "chamber": "House"
+    },
+    {
+      "first_name": "Jimmy",
+      "last_name": "Patronis",
+      "state": "Florida",
+      "district": "1",
+      "party": "Republican",
+      "chamber": "House"
+    },
+    {
+      "first_name": "Randy",
+      "last_name": "Fine",
+      "state": "Florida",
+      "district": "6",
       "party": "Republican",
       "chamber": "House"
     },
@@ -1883,18 +2123,10 @@
       "chamber": "House"
     },
     {
-      "first_name": "Johnny",
-      "last_name": "Olszewski",
-      "state": "Maryland",
-      "district": "2",
-      "party": "Democratic",
-      "chamber": "House"
-    },
-    {
-      "first_name": "Kristen",
-      "last_name": "McDonald Rivet",
-      "state": "Michigan",
-      "district": "8",
+      "first_name": "Sarah",
+      "last_name": "McBride",
+      "state": "Delaware",
+      "district": "",
       "party": "Democratic",
       "chamber": "House"
     },
@@ -1907,26 +2139,18 @@
       "chamber": "House"
     },
     {
-      "first_name": "April",
-      "last_name": "McClain Delaney",
-      "state": "Maryland",
-      "district": "6",
-      "party": "Democratic",
-      "chamber": "House"
-    },
-    {
-      "first_name": "Sarah",
-      "last_name": "Elfreth",
-      "state": "Maryland",
+      "first_name": "Brian",
+      "last_name": "Jack",
+      "state": "Georgia",
       "district": "3",
-      "party": "Democratic",
+      "party": "Republican",
       "chamber": "House"
     },
     {
-      "first_name": "Tom",
-      "last_name": "Barrett",
-      "state": "Michigan",
-      "district": "7",
+      "first_name": "Mike",
+      "last_name": "Haridopolos",
+      "state": "Florida",
+      "district": "8",
       "party": "Republican",
       "chamber": "House"
     },
@@ -1943,14 +2167,6 @@
       "last_name": "Sorensen",
       "state": "Illinois",
       "district": "17",
-      "party": "Democratic",
-      "chamber": "House"
-    },
-    {
-      "first_name": "Hillary",
-      "last_name": "Scholten",
-      "state": "Michigan",
-      "district": "3",
       "party": "Democratic",
       "chamber": "House"
     },
@@ -1979,6 +2195,22 @@
       "chamber": "House"
     },
     {
+      "first_name": "Jared",
+      "last_name": "Moskowitz",
+      "state": "Florida",
+      "district": "23",
+      "party": "Democratic",
+      "chamber": "House"
+    },
+    {
+      "first_name": "Cory",
+      "last_name": "Mills",
+      "state": "Florida",
+      "district": "7",
+      "party": "Republican",
+      "chamber": "House"
+    },
+    {
       "first_name": "Morgan",
       "last_name": "McGarvey",
       "state": "Kentucky",
@@ -1995,18 +2227,26 @@
       "chamber": "House"
     },
     {
+      "first_name": "Anna",
+      "last_name": "Luna",
+      "state": "Florida",
+      "district": "13",
+      "party": "Republican",
+      "chamber": "House"
+    },
+    {
+      "first_name": "Laurel",
+      "last_name": "Lee",
+      "state": "Florida",
+      "district": "15",
+      "party": "Republican",
+      "chamber": "House"
+    },
+    {
       "first_name": "Jonathan",
       "last_name": "Jackson",
       "state": "Illinois",
       "district": "1",
-      "party": "Democratic",
-      "chamber": "House"
-    },
-    {
-      "first_name": "Glenn",
-      "last_name": "Ivey",
-      "state": "Maryland",
-      "district": "4",
       "party": "Democratic",
       "chamber": "House"
     },
@@ -2016,6 +2256,14 @@
       "state": "Indiana",
       "district": "9",
       "party": "Republican",
+      "chamber": "House"
+    },
+    {
+      "first_name": "Maxwell",
+      "last_name": "Frost",
+      "state": "Florida",
+      "district": "10",
+      "party": "Democratic",
       "chamber": "House"
     },
     {
@@ -2032,6 +2280,14 @@
       "state": "Illinois",
       "district": "13",
       "party": "Democratic",
+      "chamber": "House"
+    },
+    {
+      "first_name": "Aaron",
+      "last_name": "Bean",
+      "state": "Florida",
+      "district": "4",
+      "party": "Republican",
       "chamber": "House"
     },
     {
@@ -2059,10 +2315,26 @@
       "chamber": "House"
     },
     {
+      "first_name": "Nikema",
+      "last_name": "Williams",
+      "state": "Georgia",
+      "district": "5",
+      "party": "Democratic",
+      "chamber": "House"
+    },
+    {
       "first_name": "Victoria",
       "last_name": "Spartz",
       "state": "Indiana",
       "district": "5",
+      "party": "Republican",
+      "chamber": "House"
+    },
+    {
+      "first_name": "Maria",
+      "last_name": "Salazar",
+      "state": "Florida",
+      "district": "27",
       "party": "Republican",
       "chamber": "House"
     },
@@ -2091,14 +2363,6 @@
       "chamber": "House"
     },
     {
-      "first_name": "Lisa",
-      "last_name": "McClain",
-      "state": "Michigan",
-      "district": "9",
-      "party": "Republican",
-      "chamber": "House"
-    },
-    {
       "first_name": "Tracey",
       "last_name": "Mann",
       "state": "Kansas",
@@ -2115,10 +2379,34 @@
       "chamber": "House"
     },
     {
+      "first_name": "Carlos",
+      "last_name": "Gimenez",
+      "state": "Florida",
+      "district": "28",
+      "party": "Republican",
+      "chamber": "House"
+    },
+    {
+      "first_name": "Scott",
+      "last_name": "Franklin",
+      "state": "Florida",
+      "district": "18",
+      "party": "Republican",
+      "chamber": "House"
+    },
+    {
       "first_name": "Randy",
       "last_name": "Feenstra",
       "state": "Iowa",
       "district": "4",
+      "party": "Republican",
+      "chamber": "House"
+    },
+    {
+      "first_name": "Byron",
+      "last_name": "Donalds",
+      "state": "Florida",
+      "district": "19",
       "party": "Republican",
       "chamber": "House"
     },
@@ -2131,35 +2419,11 @@
       "chamber": "House"
     },
     {
-      "first_name": "Jake",
-      "last_name": "Auchincloss",
-      "state": "Massachusetts",
-      "district": "4",
-      "party": "Democratic",
-      "chamber": "House"
-    },
-    {
-      "first_name": "Jared",
-      "last_name": "Golden",
-      "state": "Maine",
-      "district": "2",
-      "party": "Democratic",
-      "chamber": "House"
-    },
-    {
-      "first_name": "Ayanna",
-      "last_name": "Pressley",
-      "state": "Massachusetts",
-      "district": "7",
-      "party": "Democratic",
-      "chamber": "House"
-    },
-    {
-      "first_name": "Lori",
-      "last_name": "Trahan",
-      "state": "Massachusetts",
+      "first_name": "Kat",
+      "last_name": "Cammack",
+      "state": "Florida",
       "district": "3",
-      "party": "Democratic",
+      "party": "Republican",
       "chamber": "House"
     },
     {
@@ -2219,27 +2483,27 @@
       "chamber": "House"
     },
     {
+      "first_name": "W.",
+      "last_name": "Steube",
+      "state": "Florida",
+      "district": "17",
+      "party": "Republican",
+      "chamber": "House"
+    },
+    {
+      "first_name": "Jahana",
+      "last_name": "Hayes",
+      "state": "Connecticut",
+      "district": "5",
+      "party": "Democratic",
+      "chamber": "House"
+    },
+    {
       "first_name": "Ron",
       "last_name": "Estes",
       "state": "Kansas",
       "district": "4",
       "party": "Republican",
-      "chamber": "House"
-    },
-    {
-      "first_name": "Jack",
-      "last_name": "Bergman",
-      "state": "Michigan",
-      "district": "1",
-      "party": "Republican",
-      "chamber": "House"
-    },
-    {
-      "first_name": "Jamie",
-      "last_name": "Raskin",
-      "state": "Maryland",
-      "district": "8",
-      "party": "Democratic",
       "chamber": "House"
     },
     {
@@ -2267,6 +2531,38 @@
       "chamber": "House"
     },
     {
+      "first_name": "Brian",
+      "last_name": "Mast",
+      "state": "Florida",
+      "district": "21",
+      "party": "Republican",
+      "chamber": "House"
+    },
+    {
+      "first_name": "Darren",
+      "last_name": "Soto",
+      "state": "Florida",
+      "district": "9",
+      "party": "Democratic",
+      "chamber": "House"
+    },
+    {
+      "first_name": "John",
+      "last_name": "Rutherford",
+      "state": "Florida",
+      "district": "5",
+      "party": "Republican",
+      "chamber": "House"
+    },
+    {
+      "first_name": "Neal",
+      "last_name": "Dunn",
+      "state": "Florida",
+      "district": "2",
+      "party": "Republican",
+      "chamber": "House"
+    },
+    {
       "first_name": "James",
       "last_name": "Comer",
       "state": "Kentucky",
@@ -2280,30 +2576,6 @@
       "state": "Illinois",
       "district": "16",
       "party": "Republican",
-      "chamber": "House"
-    },
-    {
-      "first_name": "Debbie",
-      "last_name": "Dingell",
-      "state": "Michigan",
-      "district": "6",
-      "party": "Democratic",
-      "chamber": "House"
-    },
-    {
-      "first_name": "John",
-      "last_name": "Moolenaar",
-      "state": "Michigan",
-      "district": "2",
-      "party": "Republican",
-      "chamber": "House"
-    },
-    {
-      "first_name": "Seth",
-      "last_name": "Moulton",
-      "state": "Massachusetts",
-      "district": "6",
-      "party": "Democratic",
       "chamber": "House"
     },
     {
@@ -2331,11 +2603,11 @@
       "chamber": "House"
     },
     {
-      "first_name": "Katherine",
-      "last_name": "Clark",
-      "state": "Massachusetts",
-      "district": "5",
-      "party": "Democratic",
+      "first_name": "Earl",
+      "last_name": "Carter",
+      "state": "Georgia",
+      "district": "1",
+      "party": "Republican",
       "chamber": "House"
     },
     {
@@ -2351,6 +2623,14 @@
       "last_name": "Schneider",
       "state": "Illinois",
       "district": "10",
+      "party": "Democratic",
+      "chamber": "House"
+    },
+    {
+      "first_name": "Lois",
+      "last_name": "Frankel",
+      "state": "Florida",
+      "district": "22",
       "party": "Democratic",
       "chamber": "House"
     },
@@ -2371,30 +2651,6 @@
       "chamber": "House"
     },
     {
-      "first_name": "Bill",
-      "last_name": "Huizenga",
-      "state": "Michigan",
-      "district": "4",
-      "party": "Republican",
-      "chamber": "House"
-    },
-    {
-      "first_name": "Andy",
-      "last_name": "Harris",
-      "state": "Maryland",
-      "district": "1",
-      "party": "Republican",
-      "chamber": "House"
-    },
-    {
-      "first_name": "William",
-      "last_name": "Keating",
-      "state": "Massachusetts",
-      "district": "9",
-      "party": "Democratic",
-      "chamber": "House"
-    },
-    {
       "first_name": "Austin",
       "last_name": "Scott",
       "state": "Georgia",
@@ -2403,10 +2659,50 @@
       "chamber": "House"
     },
     {
-      "first_name": "Tim",
-      "last_name": "Walberg",
-      "state": "Michigan",
-      "district": "5",
+      "first_name": "Frederica",
+      "last_name": "Wilson",
+      "state": "Florida",
+      "district": "24",
+      "party": "Democratic",
+      "chamber": "House"
+    },
+    {
+      "first_name": "Daniel",
+      "last_name": "Webster",
+      "state": "Florida",
+      "district": "11",
+      "party": "Republican",
+      "chamber": "House"
+    },
+    {
+      "first_name": "Henry",
+      "last_name": "Johnson",
+      "state": "Georgia",
+      "district": "4",
+      "party": "Democratic",
+      "chamber": "House"
+    },
+    {
+      "first_name": "Vern",
+      "last_name": "Buchanan",
+      "state": "Florida",
+      "district": "16",
+      "party": "Republican",
+      "chamber": "House"
+    },
+    {
+      "first_name": "Kathy",
+      "last_name": "Castor",
+      "state": "Florida",
+      "district": "14",
+      "party": "Democratic",
+      "chamber": "House"
+    },
+    {
+      "first_name": "Gus",
+      "last_name": "Bilirakis",
+      "state": "Florida",
+      "district": "12",
       "party": "Republican",
       "chamber": "House"
     },
@@ -2415,14 +2711,6 @@
       "last_name": "Quigley",
       "state": "Illinois",
       "district": "5",
-      "party": "Democratic",
-      "chamber": "House"
-    },
-    {
-      "first_name": "Chellie",
-      "last_name": "Pingree",
-      "state": "Maine",
-      "district": "1",
       "party": "Democratic",
       "chamber": "House"
     },
@@ -2483,14 +2771,6 @@
       "chamber": "House"
     },
     {
-      "first_name": "James",
-      "last_name": "McGovern",
-      "state": "Massachusetts",
-      "district": "2",
-      "party": "Democratic",
-      "chamber": "House"
-    },
-    {
       "first_name": "Danny",
       "last_name": "Davis",
       "state": "Illinois",
@@ -2507,19 +2787,35 @@
       "chamber": "House"
     },
     {
-      "first_name": "Richard",
-      "last_name": "Neal",
-      "state": "Massachusetts",
-      "district": "1",
+      "first_name": "Sanford",
+      "last_name": "Bishop",
+      "state": "Georgia",
+      "district": "2",
       "party": "Democratic",
       "chamber": "House"
     },
     {
-      "first_name": "Kweisi",
-      "last_name": "Mfume",
-      "state": "Maryland",
-      "district": "7",
+      "first_name": "Eleanor",
+      "last_name": "Norton",
+      "state": "District of Columbia",
+      "district": "",
       "party": "Democratic",
+      "chamber": "House"
+    },
+    {
+      "first_name": "Debbie",
+      "last_name": "Wasserman Schultz",
+      "state": "Florida",
+      "district": "25",
+      "party": "Democratic",
+      "chamber": "House"
+    },
+    {
+      "first_name": "Mario",
+      "last_name": "Diaz-Balart",
+      "state": "Florida",
+      "district": "26",
+      "party": "Republican",
       "chamber": "House"
     },
     {
@@ -2527,14 +2823,6 @@
       "last_name": "Case",
       "state": "Hawaii",
       "district": "1",
-      "party": "Democratic",
-      "chamber": "House"
-    },
-    {
-      "first_name": "Stephen",
-      "last_name": "Lynch",
-      "state": "Massachusetts",
-      "district": "8",
       "party": "Democratic",
       "chamber": "House"
     },
@@ -2547,27 +2835,27 @@
       "chamber": "House"
     },
     {
-      "first_name": "Steny",
-      "last_name": "Hoyer",
-      "state": "Maryland",
-      "district": "5",
+      "first_name": "Aisha",
+      "last_name": "Wahab",
+      "state": "California",
+      "district": "14",
       "party": "Democratic",
       "chamber": "House"
     },
     {
-      "first_name": "Jimmy",
-      "last_name": "Patronis",
-      "state": "Florida",
+      "first_name": "James",
+      "last_name": "Gallagher",
+      "state": "California",
       "district": "1",
       "party": "Republican",
       "chamber": "House"
     },
     {
-      "first_name": "Randy",
-      "last_name": "Fine",
-      "state": "Florida",
-      "district": "6",
-      "party": "Republican",
+      "first_name": "Adelita",
+      "last_name": "Grijalva",
+      "state": "Arizona",
+      "district": "7",
+      "party": "Democratic",
       "chamber": "House"
     },
     {
@@ -2583,6 +2871,14 @@
       "last_name": "Tran",
       "state": "California",
       "district": "45",
+      "party": "Democratic",
+      "chamber": "House"
+    },
+    {
+      "first_name": "Lateefah",
+      "last_name": "Simon",
+      "state": "California",
+      "district": "12",
       "party": "Democratic",
       "chamber": "House"
     },
@@ -2603,19 +2899,11 @@
       "chamber": "House"
     },
     {
-      "first_name": "Sarah",
-      "last_name": "McBride",
-      "state": "Delaware",
-      "district": "",
+      "first_name": "Sam",
+      "last_name": "Liccardo",
+      "state": "California",
+      "district": "16",
       "party": "Democratic",
-      "chamber": "House"
-    },
-    {
-      "first_name": "Brian",
-      "last_name": "Jack",
-      "state": "Georgia",
-      "district": "3",
-      "party": "Republican",
       "chamber": "House"
     },
     {
@@ -2627,11 +2915,19 @@
       "chamber": "House"
     },
     {
-      "first_name": "Mike",
-      "last_name": "Haridopolos",
-      "state": "Florida",
+      "first_name": "Abraham",
+      "last_name": "Hamadeh",
+      "state": "Arizona",
       "district": "8",
       "party": "Republican",
+      "chamber": "House"
+    },
+    {
+      "first_name": "Adam",
+      "last_name": "Gray",
+      "state": "California",
+      "district": "13",
+      "party": "Democratic",
       "chamber": "House"
     },
     {
@@ -2639,6 +2935,14 @@
       "last_name": "Friedman",
       "state": "California",
       "district": "30",
+      "party": "Democratic",
+      "chamber": "House"
+    },
+    {
+      "first_name": "Shomari",
+      "last_name": "Figures",
+      "state": "Alabama",
+      "district": "2",
       "party": "Democratic",
       "chamber": "House"
     },
@@ -2659,10 +2963,26 @@
       "chamber": "House"
     },
     {
+      "first_name": "Yassamin",
+      "last_name": "Ansari",
+      "state": "Arizona",
+      "district": "3",
+      "party": "Democratic",
+      "chamber": "House"
+    },
+    {
       "first_name": "Vince",
       "last_name": "Fong",
       "state": "California",
       "district": "20",
+      "party": "Republican",
+      "chamber": "House"
+    },
+    {
+      "first_name": "Dale",
+      "last_name": "Strong",
+      "state": "Alabama",
+      "district": "5",
       "party": "Republican",
       "chamber": "House"
     },
@@ -2675,35 +2995,19 @@
       "chamber": "House"
     },
     {
-      "first_name": "Jared",
-      "last_name": "Moskowitz",
-      "state": "Florida",
-      "district": "23",
+      "first_name": "Kevin",
+      "last_name": "Mullin",
+      "state": "California",
+      "district": "15",
       "party": "Democratic",
       "chamber": "House"
     },
     {
-      "first_name": "Cory",
-      "last_name": "Mills",
-      "state": "Florida",
-      "district": "7",
-      "party": "Republican",
-      "chamber": "House"
-    },
-    {
-      "first_name": "Anna",
-      "last_name": "Luna",
-      "state": "Florida",
-      "district": "13",
-      "party": "Republican",
-      "chamber": "House"
-    },
-    {
-      "first_name": "Laurel",
-      "last_name": "Lee",
-      "state": "Florida",
-      "district": "15",
-      "party": "Republican",
+      "first_name": "Kevin",
+      "last_name": "Kiley",
+      "state": "California",
+      "district": "3",
+      "party": "Independent",
       "chamber": "House"
     },
     {
@@ -2723,18 +3027,18 @@
       "chamber": "House"
     },
     {
-      "first_name": "Maxwell",
-      "last_name": "Frost",
-      "state": "Florida",
-      "district": "10",
-      "party": "Democratic",
+      "first_name": "Elijah",
+      "last_name": "Crane",
+      "state": "Arizona",
+      "district": "2",
+      "party": "Republican",
       "chamber": "House"
     },
     {
-      "first_name": "Aaron",
-      "last_name": "Bean",
-      "state": "Florida",
-      "district": "4",
+      "first_name": "Juan",
+      "last_name": "Ciscomani",
+      "state": "Arizona",
+      "district": "6",
       "party": "Republican",
       "chamber": "House"
     },
@@ -2755,18 +3059,10 @@
       "chamber": "House"
     },
     {
-      "first_name": "Nikema",
-      "last_name": "Williams",
-      "state": "Georgia",
-      "district": "5",
-      "party": "Democratic",
-      "chamber": "House"
-    },
-    {
-      "first_name": "Maria",
-      "last_name": "Salazar",
-      "state": "Florida",
-      "district": "27",
+      "first_name": "Barry",
+      "last_name": "Moore",
+      "state": "Alabama",
+      "district": "1",
       "party": "Republican",
       "chamber": "House"
     },
@@ -2779,59 +3075,11 @@
       "chamber": "House"
     },
     {
-      "first_name": "Carlos",
-      "last_name": "Gimenez",
-      "state": "Florida",
-      "district": "28",
-      "party": "Republican",
-      "chamber": "House"
-    },
-    {
-      "first_name": "Scott",
-      "last_name": "Franklin",
-      "state": "Florida",
-      "district": "18",
-      "party": "Republican",
-      "chamber": "House"
-    },
-    {
-      "first_name": "Byron",
-      "last_name": "Donalds",
-      "state": "Florida",
-      "district": "19",
-      "party": "Republican",
-      "chamber": "House"
-    },
-    {
-      "first_name": "Kat",
-      "last_name": "Cammack",
-      "state": "Florida",
-      "district": "3",
-      "party": "Republican",
-      "chamber": "House"
-    },
-    {
       "first_name": "Lauren",
       "last_name": "Boebert",
       "state": "Colorado",
       "district": "4",
       "party": "Republican",
-      "chamber": "House"
-    },
-    {
-      "first_name": "W.",
-      "last_name": "Steube",
-      "state": "Florida",
-      "district": "17",
-      "party": "Republican",
-      "chamber": "House"
-    },
-    {
-      "first_name": "Jahana",
-      "last_name": "Hayes",
-      "state": "Connecticut",
-      "district": "5",
-      "party": "Democratic",
       "chamber": "House"
     },
     {
@@ -2867,43 +3115,19 @@
       "chamber": "House"
     },
     {
-      "first_name": "Jimmy",
-      "last_name": "Gomez",
+      "first_name": "Josh",
+      "last_name": "Harder",
       "state": "California",
-      "district": "34",
-      "party": "Democratic",
-      "chamber": "House"
-    },
-    {
-      "first_name": "Brian",
-      "last_name": "Mast",
-      "state": "Florida",
-      "district": "21",
-      "party": "Republican",
-      "chamber": "House"
-    },
-    {
-      "first_name": "Darren",
-      "last_name": "Soto",
-      "state": "Florida",
       "district": "9",
       "party": "Democratic",
       "chamber": "House"
     },
     {
-      "first_name": "John",
-      "last_name": "Rutherford",
-      "state": "Florida",
-      "district": "5",
-      "party": "Republican",
-      "chamber": "House"
-    },
-    {
-      "first_name": "Neal",
-      "last_name": "Dunn",
-      "state": "Florida",
-      "district": "2",
-      "party": "Republican",
+      "first_name": "Greg",
+      "last_name": "Stanton",
+      "state": "Arizona",
+      "district": "4",
+      "party": "Democratic",
       "chamber": "House"
     },
     {
@@ -2931,6 +3155,14 @@
       "chamber": "House"
     },
     {
+      "first_name": "Andy",
+      "last_name": "Biggs",
+      "state": "Arizona",
+      "district": "5",
+      "party": "Republican",
+      "chamber": "House"
+    },
+    {
       "first_name": "Jimmy",
       "last_name": "Panetta",
       "state": "California",
@@ -2944,14 +3176,6 @@
       "state": "California",
       "district": "17",
       "party": "Democratic",
-      "chamber": "House"
-    },
-    {
-      "first_name": "Earl",
-      "last_name": "Carter",
-      "state": "Georgia",
-      "district": "1",
-      "party": "Republican",
       "chamber": "House"
     },
     {
@@ -2979,11 +3203,43 @@
       "chamber": "House"
     },
     {
-      "first_name": "Lois",
-      "last_name": "Frankel",
-      "state": "Florida",
-      "district": "22",
+      "first_name": "Mark",
+      "last_name": "DeSaulnier",
+      "state": "California",
+      "district": "10",
       "party": "Democratic",
+      "chamber": "House"
+    },
+    {
+      "first_name": "Bruce",
+      "last_name": "Westerman",
+      "state": "Arkansas",
+      "district": "4",
+      "party": "Republican",
+      "chamber": "House"
+    },
+    {
+      "first_name": "J.",
+      "last_name": "Hill",
+      "state": "Arkansas",
+      "district": "2",
+      "party": "Republican",
+      "chamber": "House"
+    },
+    {
+      "first_name": "Aumua",
+      "last_name": "Radewagen",
+      "state": "American Samoa",
+      "district": "",
+      "party": "Republican",
+      "chamber": "House"
+    },
+    {
+      "first_name": "Gary",
+      "last_name": "Palmer",
+      "state": "Alabama",
+      "district": "6",
+      "party": "Republican",
       "chamber": "House"
     },
     {
@@ -3035,382 +3291,6 @@
       "chamber": "House"
     },
     {
-      "first_name": "Judy",
-      "last_name": "Chu",
-      "state": "California",
-      "district": "28",
-      "party": "Democratic",
-      "chamber": "House"
-    },
-    {
-      "first_name": "Frederica",
-      "last_name": "Wilson",
-      "state": "Florida",
-      "district": "24",
-      "party": "Democratic",
-      "chamber": "House"
-    },
-    {
-      "first_name": "Daniel",
-      "last_name": "Webster",
-      "state": "Florida",
-      "district": "11",
-      "party": "Republican",
-      "chamber": "House"
-    },
-    {
-      "first_name": "Henry",
-      "last_name": "Johnson",
-      "state": "Georgia",
-      "district": "4",
-      "party": "Democratic",
-      "chamber": "House"
-    },
-    {
-      "first_name": "Vern",
-      "last_name": "Buchanan",
-      "state": "Florida",
-      "district": "16",
-      "party": "Republican",
-      "chamber": "House"
-    },
-    {
-      "first_name": "Kathy",
-      "last_name": "Castor",
-      "state": "Florida",
-      "district": "14",
-      "party": "Democratic",
-      "chamber": "House"
-    },
-    {
-      "first_name": "Gus",
-      "last_name": "Bilirakis",
-      "state": "Florida",
-      "district": "12",
-      "party": "Republican",
-      "chamber": "House"
-    },
-    {
-      "first_name": "Joe",
-      "last_name": "Courtney",
-      "state": "Connecticut",
-      "district": "2",
-      "party": "Democratic",
-      "chamber": "House"
-    },
-    {
-      "first_name": "James",
-      "last_name": "Himes",
-      "state": "Connecticut",
-      "district": "4",
-      "party": "Democratic",
-      "chamber": "House"
-    },
-    {
-      "first_name": "John",
-      "last_name": "Larson",
-      "state": "Connecticut",
-      "district": "1",
-      "party": "Democratic",
-      "chamber": "House"
-    },
-    {
-      "first_name": "Brad",
-      "last_name": "Sherman",
-      "state": "California",
-      "district": "32",
-      "party": "Democratic",
-      "chamber": "House"
-    },
-    {
-      "first_name": "Diana",
-      "last_name": "DeGette",
-      "state": "Colorado",
-      "district": "1",
-      "party": "Democratic",
-      "chamber": "House"
-    },
-    {
-      "first_name": "Maxine",
-      "last_name": "Waters",
-      "state": "California",
-      "district": "43",
-      "party": "Democratic",
-      "chamber": "House"
-    },
-    {
-      "first_name": "Sanford",
-      "last_name": "Bishop",
-      "state": "Georgia",
-      "district": "2",
-      "party": "Democratic",
-      "chamber": "House"
-    },
-    {
-      "first_name": "Eleanor",
-      "last_name": "Norton",
-      "state": "District of Columbia",
-      "district": "",
-      "party": "Democratic",
-      "chamber": "House"
-    },
-    {
-      "first_name": "Debbie",
-      "last_name": "Wasserman Schultz",
-      "state": "Florida",
-      "district": "25",
-      "party": "Democratic",
-      "chamber": "House"
-    },
-    {
-      "first_name": "Jim",
-      "last_name": "Costa",
-      "state": "California",
-      "district": "21",
-      "party": "Democratic",
-      "chamber": "House"
-    },
-    {
-      "first_name": "Mario",
-      "last_name": "Diaz-Balart",
-      "state": "Florida",
-      "district": "26",
-      "party": "Republican",
-      "chamber": "House"
-    },
-    {
-      "first_name": "Linda",
-      "last_name": "Sánchez",
-      "state": "California",
-      "district": "38",
-      "party": "Democratic",
-      "chamber": "House"
-    },
-    {
-      "first_name": "Darrell",
-      "last_name": "Issa",
-      "state": "California",
-      "district": "48",
-      "party": "Republican",
-      "chamber": "House"
-    },
-    {
-      "first_name": "Ken",
-      "last_name": "Calvert",
-      "state": "California",
-      "district": "41",
-      "party": "Republican",
-      "chamber": "House"
-    },
-    {
-      "first_name": "Rosa",
-      "last_name": "DeLauro",
-      "state": "Connecticut",
-      "district": "3",
-      "party": "Democratic",
-      "chamber": "House"
-    },
-    {
-      "first_name": "Zoe",
-      "last_name": "Lofgren",
-      "state": "California",
-      "district": "18",
-      "party": "Democratic",
-      "chamber": "House"
-    },
-    {
-      "first_name": "Aisha",
-      "last_name": "Wahab",
-      "state": "California",
-      "district": "14",
-      "party": "Democratic",
-      "chamber": "House"
-    },
-    {
-      "first_name": "James",
-      "last_name": "Gallagher",
-      "state": "California",
-      "district": "1",
-      "party": "Republican",
-      "chamber": "House"
-    },
-    {
-      "first_name": "Adelita",
-      "last_name": "Grijalva",
-      "state": "Arizona",
-      "district": "7",
-      "party": "Democratic",
-      "chamber": "House"
-    },
-    {
-      "first_name": "Lateefah",
-      "last_name": "Simon",
-      "state": "California",
-      "district": "12",
-      "party": "Democratic",
-      "chamber": "House"
-    },
-    {
-      "first_name": "Sam",
-      "last_name": "Liccardo",
-      "state": "California",
-      "district": "16",
-      "party": "Democratic",
-      "chamber": "House"
-    },
-    {
-      "first_name": "Abraham",
-      "last_name": "Hamadeh",
-      "state": "Arizona",
-      "district": "8",
-      "party": "Republican",
-      "chamber": "House"
-    },
-    {
-      "first_name": "Adam",
-      "last_name": "Gray",
-      "state": "California",
-      "district": "13",
-      "party": "Democratic",
-      "chamber": "House"
-    },
-    {
-      "first_name": "Shomari",
-      "last_name": "Figures",
-      "state": "Alabama",
-      "district": "2",
-      "party": "Democratic",
-      "chamber": "House"
-    },
-    {
-      "first_name": "Nicholas",
-      "last_name": "Begich",
-      "state": "Alaska",
-      "district": "",
-      "party": "Republican",
-      "chamber": "House"
-    },
-    {
-      "first_name": "Yassamin",
-      "last_name": "Ansari",
-      "state": "Arizona",
-      "district": "3",
-      "party": "Democratic",
-      "chamber": "House"
-    },
-    {
-      "first_name": "Dale",
-      "last_name": "Strong",
-      "state": "Alabama",
-      "district": "5",
-      "party": "Republican",
-      "chamber": "House"
-    },
-    {
-      "first_name": "Kevin",
-      "last_name": "Mullin",
-      "state": "California",
-      "district": "15",
-      "party": "Democratic",
-      "chamber": "House"
-    },
-    {
-      "first_name": "Kevin",
-      "last_name": "Kiley",
-      "state": "California",
-      "district": "3",
-      "party": "Independent",
-      "chamber": "House"
-    },
-    {
-      "first_name": "Elijah",
-      "last_name": "Crane",
-      "state": "Arizona",
-      "district": "2",
-      "party": "Republican",
-      "chamber": "House"
-    },
-    {
-      "first_name": "Juan",
-      "last_name": "Ciscomani",
-      "state": "Arizona",
-      "district": "6",
-      "party": "Republican",
-      "chamber": "House"
-    },
-    {
-      "first_name": "Barry",
-      "last_name": "Moore",
-      "state": "Alabama",
-      "district": "1",
-      "party": "Republican",
-      "chamber": "House"
-    },
-    {
-      "first_name": "Josh",
-      "last_name": "Harder",
-      "state": "California",
-      "district": "9",
-      "party": "Democratic",
-      "chamber": "House"
-    },
-    {
-      "first_name": "Greg",
-      "last_name": "Stanton",
-      "state": "Arizona",
-      "district": "4",
-      "party": "Democratic",
-      "chamber": "House"
-    },
-    {
-      "first_name": "Andy",
-      "last_name": "Biggs",
-      "state": "Arizona",
-      "district": "5",
-      "party": "Republican",
-      "chamber": "House"
-    },
-    {
-      "first_name": "Mark",
-      "last_name": "DeSaulnier",
-      "state": "California",
-      "district": "10",
-      "party": "Democratic",
-      "chamber": "House"
-    },
-    {
-      "first_name": "Bruce",
-      "last_name": "Westerman",
-      "state": "Arkansas",
-      "district": "4",
-      "party": "Republican",
-      "chamber": "House"
-    },
-    {
-      "first_name": "J.",
-      "last_name": "Hill",
-      "state": "Arkansas",
-      "district": "2",
-      "party": "Republican",
-      "chamber": "House"
-    },
-    {
-      "first_name": "Aumua",
-      "last_name": "Radewagen",
-      "state": "American Samoa",
-      "district": "",
-      "party": "Republican",
-      "chamber": "House"
-    },
-    {
-      "first_name": "Gary",
-      "last_name": "Palmer",
-      "state": "Alabama",
-      "district": "6",
-      "party": "Republican",
-      "chamber": "House"
-    },
-    {
       "first_name": "Ami",
       "last_name": "Bera",
       "state": "California",
@@ -3431,6 +3311,14 @@
       "last_name": "Garamendi",
       "state": "California",
       "district": "8",
+      "party": "Democratic",
+      "chamber": "House"
+    },
+    {
+      "first_name": "Judy",
+      "last_name": "Chu",
+      "state": "California",
+      "district": "28",
       "party": "Democratic",
       "chamber": "House"
     },
@@ -3475,6 +3363,22 @@
       "chamber": "House"
     },
     {
+      "first_name": "Joe",
+      "last_name": "Courtney",
+      "state": "Connecticut",
+      "district": "2",
+      "party": "Democratic",
+      "chamber": "House"
+    },
+    {
+      "first_name": "James",
+      "last_name": "Himes",
+      "state": "Connecticut",
+      "district": "4",
+      "party": "Democratic",
+      "chamber": "House"
+    },
+    {
       "first_name": "Tom",
       "last_name": "McClintock",
       "state": "California",
@@ -3507,6 +3411,30 @@
       "chamber": "House"
     },
     {
+      "first_name": "John",
+      "last_name": "Larson",
+      "state": "Connecticut",
+      "district": "1",
+      "party": "Democratic",
+      "chamber": "House"
+    },
+    {
+      "first_name": "Brad",
+      "last_name": "Sherman",
+      "state": "California",
+      "district": "32",
+      "party": "Democratic",
+      "chamber": "House"
+    },
+    {
+      "first_name": "Diana",
+      "last_name": "DeGette",
+      "state": "Colorado",
+      "district": "1",
+      "party": "Democratic",
+      "chamber": "House"
+    },
+    {
       "first_name": "Robert",
       "last_name": "Aderholt",
       "state": "Alabama",
@@ -3515,11 +3443,147 @@
       "chamber": "House"
     },
     {
+      "first_name": "Maxine",
+      "last_name": "Waters",
+      "state": "California",
+      "district": "43",
+      "party": "Democratic",
+      "chamber": "House"
+    },
+    {
+      "first_name": "Jim",
+      "last_name": "Costa",
+      "state": "California",
+      "district": "21",
+      "party": "Democratic",
+      "chamber": "House"
+    },
+    {
       "first_name": "Mike",
       "last_name": "Rogers",
       "state": "Alabama",
       "district": "3",
       "party": "Republican",
+      "chamber": "House"
+    },
+    {
+      "first_name": "Linda",
+      "last_name": "Sánchez",
+      "state": "California",
+      "district": "38",
+      "party": "Democratic",
+      "chamber": "House"
+    },
+    {
+      "first_name": "Darrell",
+      "last_name": "Issa",
+      "state": "California",
+      "district": "48",
+      "party": "Republican",
+      "chamber": "House"
+    },
+    {
+      "first_name": "Ken",
+      "last_name": "Calvert",
+      "state": "California",
+      "district": "41",
+      "party": "Republican",
+      "chamber": "House"
+    },
+    {
+      "first_name": "Rosa",
+      "last_name": "DeLauro",
+      "state": "Connecticut",
+      "district": "3",
+      "party": "Democratic",
+      "chamber": "House"
+    },
+    {
+      "first_name": "Zoe",
+      "last_name": "Lofgren",
+      "state": "California",
+      "district": "18",
+      "party": "Democratic",
+      "chamber": "House"
+    },
+    {
+      "first_name": "Nicholas",
+      "last_name": "Begich",
+      "state": "Alaska",
+      "district": "",
+      "party": "Republican",
+      "chamber": "House"
+    },
+    {
+      "first_name": "Sylvester",
+      "last_name": "Turner",
+      "state": "Texas",
+      "district": "18",
+      "party": "Democratic",
+      "chamber": "House"
+    },
+    {
+      "first_name": "C.",
+      "last_name": "Young",
+      "state": "Florida",
+      "district": "13",
+      "party": "Republican",
+      "chamber": "House"
+    },
+    {
+      "first_name": "Patsy",
+      "last_name": "Mink",
+      "state": "Hawaii",
+      "district": "2",
+      "party": "Democratic",
+      "chamber": "House"
+    },
+    {
+      "first_name": "David",
+      "last_name": "Scott",
+      "state": "Georgia",
+      "district": "13",
+      "party": "Democratic",
+      "chamber": "House"
+    },
+    {
+      "first_name": "John",
+      "last_name": "Lewis",
+      "state": "Georgia",
+      "district": "5",
+      "party": "Democratic",
+      "chamber": "House"
+    },
+    {
+      "first_name": "Sheila",
+      "last_name": "Jackson Lee",
+      "state": "Texas",
+      "district": "18",
+      "party": "Democratic",
+      "chamber": "House"
+    },
+    {
+      "first_name": "Gerald",
+      "last_name": "Connolly",
+      "state": "Virginia",
+      "district": "11",
+      "party": "Democratic",
+      "chamber": "House"
+    },
+    {
+      "first_name": "Michael",
+      "last_name": "Waltz",
+      "state": "Florida",
+      "district": "6",
+      "party": "Republican",
+      "chamber": "House"
+    },
+    {
+      "first_name": "Jimmy",
+      "last_name": "Gomez",
+      "state": "California",
+      "district": "34",
+      "party": "Democratic",
       "chamber": "House"
     },
     {
@@ -5934,70 +5998,6 @@
       "first_name": "Robert",
       "last_name": "Byrd",
       "state": "West Virginia",
-      "district": "At-Large",
-      "party": "Democratic",
-      "chamber": "Senate"
-    },
-    {
-      "first_name": "Strom",
-      "last_name": "Thurmond",
-      "state": "South Carolina",
-      "district": "At-Large",
-      "party": "Republican",
-      "chamber": "Senate"
-    },
-    {
-      "first_name": "Frank",
-      "last_name": "Tejeda",
-      "state": "Texas",
-      "district": "28",
-      "party": "Democratic",
-      "chamber": "House"
-    },
-    {
-      "first_name": "John",
-      "last_name": "Stennis",
-      "state": "Mississippi",
-      "district": "At-Large",
-      "party": "Democratic",
-      "chamber": "Senate"
-    },
-    {
-      "first_name": "Richard",
-      "last_name": "Russell",
-      "state": "Georgia",
-      "district": "At-Large",
-      "party": "Democratic",
-      "chamber": "Senate"
-    },
-    {
-      "first_name": "Milton",
-      "last_name": "Young",
-      "state": "North Dakota",
-      "district": "At-Large",
-      "party": "Republican",
-      "chamber": "Senate"
-    },
-    {
-      "first_name": "James",
-      "last_name": "Scheuer",
-      "state": "New York",
-      "district": "8",
-      "party": "Democratic",
-      "chamber": "House"
-    },
-    {
-      "first_name": "Warren",
-      "last_name": "Magnuson",
-      "state": "Washington",
-      "district": "At-Large",
-      "party": "Democratic",
-      "chamber": "Senate"
-    },
-    {
-      "first_name": "Allen",
-      "last_name": "Ellender",
-      "state": "Louisiana",
       "district": "At-Large",
       "party": "Democratic",
       "chamber": "Senate"
