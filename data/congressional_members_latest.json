@@ -1,7 +1,15 @@
 {
-  "last_updated": "2026-12-06T15:06:39.470796",
+  "last_updated": "2026-12-07T18:17:09.859902",
   "total_members": 750,
   "members": [
+    {
+      "first_name": "Mark",
+      "last_name": "Tedford",
+      "state": "Oklahoma",
+      "district": "1",
+      "party": "Republican",
+      "chamber": "House"
+    },
     {
       "first_name": "Kevin",
       "last_name": "Hern",
@@ -440,14 +448,6 @@
       "state": "Texas",
       "district": "37",
       "party": "Democratic",
-      "chamber": "House"
-    },
-    {
-      "first_name": "Mark",
-      "last_name": "Tedford",
-      "state": "Oklahoma",
-      "district": "1",
-      "party": "Republican",
       "chamber": "House"
     },
     {

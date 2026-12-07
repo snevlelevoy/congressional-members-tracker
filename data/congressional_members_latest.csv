@@ -1,4 +1,5 @@
 first_name,last_name,state,district,party,chamber
+Mark,Tedford,Oklahoma,1,Republican,House
 Kevin,Hern,Oklahoma,At-Large,Republican,Senate
 James,Walkinshaw,Virginia,11,Democratic,House
 Eugene,Vindman,Virginia,7,Democratic,House
@@ -54,7 +55,6 @@ Henry,Cuellar,Texas,28,Democratic,House
 John,Carter,Texas,31,Republican,House
 Rick,Larsen,Washington,2,Democratic,House
 Lloyd,Doggett,Texas,37,Democratic,House
-Mark,Tedford,Oklahoma,1,Republican,House
 Christian,Menefee,Texas,18,Democratic,House
 Matt,Van Epps,Tennessee,7,Republican,House
 David,Taylor,Ohio,2,Republican,House
