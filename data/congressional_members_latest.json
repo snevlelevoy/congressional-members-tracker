@@ -1,7 +1,15 @@
 {
-  "last_updated": "2026-12-08T17:34:35.209413",
+  "last_updated": "2026-12-09T19:52:50.725631",
   "total_members": 750,
   "members": [
+    {
+      "first_name": "David",
+      "last_name": "Vitter",
+      "state": "Louisiana",
+      "district": "At-Large",
+      "party": "Republican",
+      "chamber": "Senate"
+    },
     {
       "first_name": "Mark",
       "last_name": "Tedford",
@@ -5992,14 +6000,6 @@
       "state": "Utah",
       "district": "At-Large",
       "party": "Republican",
-      "chamber": "Senate"
-    },
-    {
-      "first_name": "Robert",
-      "last_name": "Byrd",
-      "state": "West Virginia",
-      "district": "At-Large",
-      "party": "Democratic",
       "chamber": "Senate"
     }
   ]

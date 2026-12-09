@@ -1,4 +1,5 @@
 first_name,last_name,state,district,party,chamber
+David,Vitter,Louisiana,At-Large,Republican,Senate
 Mark,Tedford,Oklahoma,1,Republican,House
 Kevin,Hern,Oklahoma,At-Large,Republican,Senate
 James,Walkinshaw,Virginia,11,Democratic,House
@@ -748,4 +749,3 @@ Ted,Stevens,Alaska,At-Large,Republican,Senate
 Patrick,Leahy,Vermont,At-Large,Democratic,Senate
 Daniel,Inouye,Hawaii,At-Large,Democratic,Senate
 Orrin,Hatch,Utah,At-Large,Republican,Senate
-Robert,Byrd,West Virginia,At-Large,Democratic,Senate
