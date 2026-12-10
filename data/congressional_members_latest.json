@@ -1,7 +1,23 @@
 {
-  "last_updated": "2026-12-09T19:52:50.725631",
+  "last_updated": "2026-12-10T21:53:16.704516",
   "total_members": 750,
   "members": [
+    {
+      "first_name": "Durward",
+      "last_name": "Hall",
+      "state": "Missouri",
+      "district": "7",
+      "party": "Republican",
+      "chamber": "House"
+    },
+    {
+      "first_name": "Thomas",
+      "last_name": "Barrett",
+      "state": "Wisconsin",
+      "district": "5",
+      "party": "Democratic",
+      "chamber": "House"
+    },
     {
       "first_name": "David",
       "last_name": "Vitter",
@@ -5131,14 +5147,6 @@
       "chamber": "House"
     },
     {
-      "first_name": "Durward",
-      "last_name": "Hall",
-      "state": "Missouri",
-      "district": "7",
-      "party": "Republican",
-      "chamber": "House"
-    },
-    {
       "first_name": "George",
       "last_name": "Hagen",
       "state": "Georgia",
@@ -5992,14 +6000,6 @@
       "state": "Hawaii",
       "district": "At-Large",
       "party": "Democratic",
-      "chamber": "Senate"
-    },
-    {
-      "first_name": "Orrin",
-      "last_name": "Hatch",
-      "state": "Utah",
-      "district": "At-Large",
-      "party": "Republican",
       "chamber": "Senate"
     }
   ]
