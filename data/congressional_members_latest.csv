@@ -1,4 +1,7 @@
 first_name,last_name,state,district,party,chamber
+Thomas,Luken,Ohio,1,Democratic,House
+Charles,Luken,Ohio,1,Democratic,House
+Alan,Armstrong,Oklahoma,At-Large,Republican,Senate
 Durward,Hall,Missouri,7,Republican,House
 Thomas,Barrett,Wisconsin,5,Democratic,House
 David,Vitter,Louisiana,At-Large,Republican,Senate
@@ -452,7 +455,6 @@ Michael,Waltz,Florida,6,Republican,House
 Jimmy,Gomez,California,34,Democratic,House
 Ray,LaHood,Illinois,18,Republican,House
 Edward,Kaufman,Delaware,At-Large,Democratic,Senate
-Alan,Armstrong,Oklahoma,At-Large,Republican,Senate
 Ashley,Moody,Florida,At-Large,Republican,Senate
 Guy,Vander Jagt,Michigan,9,Republican,House
 James,Corman,California,21,Democratic,House
@@ -747,5 +749,3 @@ James,Florio,New Jersey,1,Democratic,House
 Tim,Murphy,Pennsylvania,18,Republican,House
 Ed,Weber,Ohio,9,Republican,House
 Ted,Stevens,Alaska,At-Large,Republican,Senate
-Patrick,Leahy,Vermont,At-Large,Democratic,Senate
-Daniel,Inouye,Hawaii,At-Large,Democratic,Senate

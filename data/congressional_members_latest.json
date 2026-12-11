@@ -1,7 +1,31 @@
 {
-  "last_updated": "2026-12-10T21:53:16.704516",
+  "last_updated": "2026-12-11T22:46:32.123591",
   "total_members": 750,
   "members": [
+    {
+      "first_name": "Thomas",
+      "last_name": "Luken",
+      "state": "Ohio",
+      "district": "1",
+      "party": "Democratic",
+      "chamber": "House"
+    },
+    {
+      "first_name": "Charles",
+      "last_name": "Luken",
+      "state": "Ohio",
+      "district": "1",
+      "party": "Democratic",
+      "chamber": "House"
+    },
+    {
+      "first_name": "Alan",
+      "last_name": "Armstrong",
+      "state": "Oklahoma",
+      "district": "At-Large",
+      "party": "Republican",
+      "chamber": "Senate"
+    },
     {
       "first_name": "Durward",
       "last_name": "Hall",
@@ -3627,14 +3651,6 @@
       "chamber": "Senate"
     },
     {
-      "first_name": "Alan",
-      "last_name": "Armstrong",
-      "state": "Oklahoma",
-      "district": "At-Large",
-      "party": "Republican",
-      "chamber": "Senate"
-    },
-    {
       "first_name": "Ashley",
       "last_name": "Moody",
       "state": "Florida",
@@ -5984,22 +6000,6 @@
       "state": "Alaska",
       "district": "At-Large",
       "party": "Republican",
-      "chamber": "Senate"
-    },
-    {
-      "first_name": "Patrick",
-      "last_name": "Leahy",
-      "state": "Vermont",
-      "district": "At-Large",
-      "party": "Democratic",
-      "chamber": "Senate"
-    },
-    {
-      "first_name": "Daniel",
-      "last_name": "Inouye",
-      "state": "Hawaii",
-      "district": "At-Large",
-      "party": "Democratic",
       "chamber": "Senate"
     }
   ]
