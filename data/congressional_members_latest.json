@@ -1,7 +1,23 @@
 {
-  "last_updated": "2026-12-13T20:48:59.197518",
+  "last_updated": "2026-12-15T00:18:39.674662",
   "total_members": 750,
   "members": [
+    {
+      "first_name": "Karen",
+      "last_name": "Bass",
+      "state": "California",
+      "district": "37",
+      "party": "Democratic",
+      "chamber": "House"
+    },
+    {
+      "first_name": "Bo",
+      "last_name": "Ginn",
+      "state": "Georgia",
+      "district": "1",
+      "party": "Democratic",
+      "chamber": "House"
+    },
     {
       "first_name": "Thomas",
       "last_name": "Luken",
@@ -5985,22 +6001,6 @@
       "district": "18",
       "party": "Republican",
       "chamber": "House"
-    },
-    {
-      "first_name": "Ed",
-      "last_name": "Weber",
-      "state": "Ohio",
-      "district": "9",
-      "party": "Republican",
-      "chamber": "House"
-    },
-    {
-      "first_name": "Ted",
-      "last_name": "Stevens",
-      "state": "Alaska",
-      "district": "At-Large",
-      "party": "Republican",
-      "chamber": "Senate"
     }
   ]
 }

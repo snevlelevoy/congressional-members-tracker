@@ -1,4 +1,6 @@
 first_name,last_name,state,district,party,chamber
+Karen,Bass,California,37,Democratic,House
+Bo,Ginn,Georgia,1,Democratic,House
 Thomas,Luken,Ohio,1,Democratic,House
 Charles,Luken,Ohio,1,Democratic,House
 Alan,Armstrong,Oklahoma,At-Large,Republican,Senate
@@ -747,5 +749,3 @@ Barbara-Rose,Collins,Michigan,15,Democratic,House
 Terry,Everett,Alabama,2,Republican,House
 James,Florio,New Jersey,1,Democratic,House
 Tim,Murphy,Pennsylvania,18,Republican,House
-Ed,Weber,Ohio,9,Republican,House
-Ted,Stevens,Alaska,At-Large,Republican,Senate
