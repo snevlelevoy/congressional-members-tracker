@@ -1,4 +1,9 @@
 first_name,last_name,state,district,party,chamber
+Gilbert,Gude,Maryland,8,Republican,House
+Jon,Husted,Ohio,At-Large,Republican,Senate
+Jose,Serrano,New York,15,Democratic,House
+Sherrod,Brown,Ohio,At-Large,Democratic,Senate
+James,Grover,New York,2,Republican,House
 Karen,Bass,California,37,Democratic,House
 Bo,Ginn,Georgia,1,Democratic,House
 Thomas,Luken,Ohio,1,Democratic,House
@@ -471,7 +476,6 @@ Bernie,Moreno,Ohio,At-Large,Republican,Senate
 David,McCormick,Pennsylvania,At-Large,Republican,Senate
 Andy,Kim,New Jersey,At-Large,Democratic,Senate
 James,Justice,West Virginia,At-Large,Republican,Senate
-Jon,Husted,Ohio,At-Large,Republican,Senate
 Ruben,Gallego,Arizona,At-Large,Democratic,Senate
 John,Curtis,Utah,At-Large,Republican,Senate
 Lisa,Blunt Rochester,Delaware,At-Large,Democratic,Senate
@@ -745,7 +749,3 @@ Erica,Lee Carter,Texas,18,Democratic,House
 William,Hughes,New Jersey,2,Democratic,House
 Mark,Andrews,North Dakota,At-Large,Republican,Senate
 Carolyn,Kilpatrick,Michigan,13,Democratic,House
-Barbara-Rose,Collins,Michigan,15,Democratic,House
-Terry,Everett,Alabama,2,Republican,House
-James,Florio,New Jersey,1,Democratic,House
-Tim,Murphy,Pennsylvania,18,Republican,House

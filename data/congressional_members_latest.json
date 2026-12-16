@@ -1,7 +1,47 @@
 {
-  "last_updated": "2026-12-15T00:18:39.674662",
+  "last_updated": "2026-12-16T01:50:49.603755",
   "total_members": 750,
   "members": [
+    {
+      "first_name": "Gilbert",
+      "last_name": "Gude",
+      "state": "Maryland",
+      "district": "8",
+      "party": "Republican",
+      "chamber": "House"
+    },
+    {
+      "first_name": "Jon",
+      "last_name": "Husted",
+      "state": "Ohio",
+      "district": "At-Large",
+      "party": "Republican",
+      "chamber": "Senate"
+    },
+    {
+      "first_name": "Jose",
+      "last_name": "Serrano",
+      "state": "New York",
+      "district": "15",
+      "party": "Democratic",
+      "chamber": "House"
+    },
+    {
+      "first_name": "Sherrod",
+      "last_name": "Brown",
+      "state": "Ohio",
+      "district": "At-Large",
+      "party": "Democratic",
+      "chamber": "Senate"
+    },
+    {
+      "first_name": "James",
+      "last_name": "Grover",
+      "state": "New York",
+      "district": "2",
+      "party": "Republican",
+      "chamber": "House"
+    },
     {
       "first_name": "Karen",
       "last_name": "Bass",
@@ -3779,14 +3819,6 @@
       "chamber": "Senate"
     },
     {
-      "first_name": "Jon",
-      "last_name": "Husted",
-      "state": "Ohio",
-      "district": "At-Large",
-      "party": "Republican",
-      "chamber": "Senate"
-    },
-    {
       "first_name": "Ruben",
       "last_name": "Gallego",
       "state": "Arizona",
@@ -5968,38 +6000,6 @@
       "state": "Michigan",
       "district": "13",
       "party": "Democratic",
-      "chamber": "House"
-    },
-    {
-      "first_name": "Barbara-Rose",
-      "last_name": "Collins",
-      "state": "Michigan",
-      "district": "15",
-      "party": "Democratic",
-      "chamber": "House"
-    },
-    {
-      "first_name": "Terry",
-      "last_name": "Everett",
-      "state": "Alabama",
-      "district": "2",
-      "party": "Republican",
-      "chamber": "House"
-    },
-    {
-      "first_name": "James",
-      "last_name": "Florio",
-      "state": "New Jersey",
-      "district": "1",
-      "party": "Democratic",
-      "chamber": "House"
-    },
-    {
-      "first_name": "Tim",
-      "last_name": "Murphy",
-      "state": "Pennsylvania",
-      "district": "18",
-      "party": "Republican",
       "chamber": "House"
     }
   ]
