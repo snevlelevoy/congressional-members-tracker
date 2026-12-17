@@ -1,4 +1,6 @@
 first_name,last_name,state,district,party,chamber
+Robert,Hanrahan,Illinois,3,Republican,House
+James,Hanley,New York,32,Democratic,House
 Sherrod,Brown,Ohio,At-Large,Democratic,Senate
 Gilbert,Gude,Maryland,8,Republican,House
 Jon,Husted,Ohio,At-Large,Republican,Senate
@@ -747,5 +749,3 @@ Kwanza,Hall,Georgia,5,Democratic,House
 Susan,Molinari,New York,13,Republican,House
 Erica,Lee Carter,Texas,18,Democratic,House
 William,Hughes,New Jersey,2,Democratic,House
-Mark,Andrews,North Dakota,At-Large,Republican,Senate
-Carolyn,Kilpatrick,Michigan,13,Democratic,House

@@ -1,7 +1,23 @@
 {
-  "last_updated": "2026-12-16T16:38:11.218177",
+  "last_updated": "2026-12-17T12:16:03.999837",
   "total_members": 750,
   "members": [
+    {
+      "first_name": "Robert",
+      "last_name": "Hanrahan",
+      "state": "Illinois",
+      "district": "3",
+      "party": "Republican",
+      "chamber": "House"
+    },
+    {
+      "first_name": "James",
+      "last_name": "Hanley",
+      "state": "New York",
+      "district": "32",
+      "party": "Democratic",
+      "chamber": "House"
+    },
     {
       "first_name": "Sherrod",
       "last_name": "Brown",
@@ -5983,22 +5999,6 @@
       "last_name": "Hughes",
       "state": "New Jersey",
       "district": "2",
-      "party": "Democratic",
-      "chamber": "House"
-    },
-    {
-      "first_name": "Mark",
-      "last_name": "Andrews",
-      "state": "North Dakota",
-      "district": "At-Large",
-      "party": "Republican",
-      "chamber": "Senate"
-    },
-    {
-      "first_name": "Carolyn",
-      "last_name": "Kilpatrick",
-      "state": "Michigan",
-      "district": "13",
       "party": "Democratic",
       "chamber": "House"
     }
