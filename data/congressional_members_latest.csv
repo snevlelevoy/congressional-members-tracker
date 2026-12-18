@@ -1,4 +1,6 @@
 first_name,last_name,state,district,party,chamber
+Elissa,Slotkin,Michigan,At-Large,Democratic,Senate
+Doug,Jones,Alabama,At-Large,Democratic,Senate
 Robert,Hanrahan,Illinois,3,Republican,House
 James,Hanley,New York,32,Democratic,House
 Sherrod,Brown,Ohio,At-Large,Democratic,Senate
@@ -470,7 +472,6 @@ James,Corman,California,21,Democratic,House
 "Beryl,",Anthony,Arkansas,4,Democratic,House
 Vic,Fazio,California,3,Democratic,House
 Tim,Holden,Pennsylvania,17,Democratic,House
-Elissa,Slotkin,Michigan,At-Large,Democratic,Senate
 Tim,Sheehy,Montana,At-Large,Republican,Senate
 Adam,Schiff,California,At-Large,Democratic,Senate
 James,Risch,Idaho,At-Large,Republican,Senate
@@ -748,4 +749,3 @@ Bill,Shuster,Pennsylvania,9,Republican,House
 Kwanza,Hall,Georgia,5,Democratic,House
 Susan,Molinari,New York,13,Republican,House
 Erica,Lee Carter,Texas,18,Democratic,House
-William,Hughes,New Jersey,2,Democratic,House
