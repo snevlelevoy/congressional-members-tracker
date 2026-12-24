@@ -1,4 +1,5 @@
 first_name,last_name,state,district,party,chamber
+William,Harsha,Ohio,6,Republican,House
 Frank,Murkowski,Alaska,At-Large,Republican,Senate
 Dan,Bishop,North Carolina,8,Republican,House
 Elissa,Slotkin,Michigan,At-Large,Democratic,Senate
@@ -748,4 +749,3 @@ Tim,Johnson,South Dakota,At-Large,Democratic,Senate
 Kay,Granger,Texas,12,Republican,House
 Donald,Payne,New Jersey,10,Democratic,House
 Bill,Shuster,Pennsylvania,9,Republican,House
-Kwanza,Hall,Georgia,5,Democratic,House
