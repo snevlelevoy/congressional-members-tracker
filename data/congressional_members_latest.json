@@ -1,7 +1,23 @@
 {
-  "last_updated": "2026-12-29T14:27:44.265326",
+  "last_updated": "2026-12-30T13:34:48.275246",
   "total_members": 750,
   "members": [
+    {
+      "first_name": "Kevin",
+      "last_name": "Hern",
+      "state": "Oklahoma",
+      "district": "At-Large",
+      "party": "Republican",
+      "chamber": "Senate"
+    },
+    {
+      "first_name": "Martin",
+      "last_name": "Frost",
+      "state": "Texas",
+      "district": "24",
+      "party": "Democratic",
+      "chamber": "House"
+    },
     {
       "first_name": "Lauren",
       "last_name": "Boebert",
@@ -17,14 +33,6 @@
       "district": "34",
       "party": "Democratic",
       "chamber": "House"
-    },
-    {
-      "first_name": "Kevin",
-      "last_name": "Hern",
-      "state": "Oklahoma",
-      "district": "At-Large",
-      "party": "Republican",
-      "chamber": "Senate"
     },
     {
       "first_name": "Mark",
@@ -4039,14 +4047,6 @@
       "last_name": "Kennedy",
       "state": "Rhode Island",
       "district": "1",
-      "party": "Democratic",
-      "chamber": "House"
-    },
-    {
-      "first_name": "Martin",
-      "last_name": "Frost",
-      "state": "Texas",
-      "district": "24",
       "party": "Democratic",
       "chamber": "House"
     },
