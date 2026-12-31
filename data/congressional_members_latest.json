@@ -1,7 +1,23 @@
 {
-  "last_updated": "2026-12-30T13:34:48.275246",
+  "last_updated": "2026-12-31T13:49:16.723146",
   "total_members": 750,
   "members": [
+    {
+      "first_name": "Frederick",
+      "last_name": "Heineman",
+      "state": "North Carolina",
+      "district": "4",
+      "party": "Republican",
+      "chamber": "House"
+    },
+    {
+      "first_name": "W.",
+      "last_name": "Hefner",
+      "state": "North Carolina",
+      "district": "8",
+      "party": "Democratic",
+      "chamber": "House"
+    },
     {
       "first_name": "Kevin",
       "last_name": "Hern",
@@ -5984,22 +6000,6 @@
       "state": "Texas",
       "district": "27",
       "party": "Republican",
-      "chamber": "House"
-    },
-    {
-      "first_name": "Merrill",
-      "last_name": "Cook",
-      "state": "Utah",
-      "district": "2",
-      "party": "Republican",
-      "chamber": "House"
-    },
-    {
-      "first_name": "E.",
-      "last_name": "de la Garza",
-      "state": "Texas",
-      "district": "15",
-      "party": "Democratic",
       "chamber": "House"
     }
   ]

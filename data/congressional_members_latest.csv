@@ -1,4 +1,6 @@
 first_name,last_name,state,district,party,chamber
+Frederick,Heineman,North Carolina,4,Republican,House
+W.,Hefner,North Carolina,8,Democratic,House
 Kevin,Hern,Oklahoma,At-Large,Republican,Senate
 Martin,Frost,Texas,24,Democratic,House
 Lauren,Boebert,Colorado,4,Republican,House
@@ -747,5 +749,3 @@ Claude,Leach,Louisiana,4,Democratic,House
 Lawrence,Hogan,Maryland,5,Republican,House
 John,Flynt,Georgia,6,Democratic,House
 Blake,Farenthold,Texas,27,Republican,House
-Merrill,Cook,Utah,2,Republican,House
-E.,de la Garza,Texas,15,Democratic,House
